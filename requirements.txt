@@ -1,0 +1,4 @@
+# KPI-15 verification harness
+paho-mqtt==2.1.0
+amqtt==0.12.2
+numpy

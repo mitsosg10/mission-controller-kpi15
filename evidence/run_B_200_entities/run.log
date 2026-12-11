@@ -1,0 +1,16 @@
+[    0.00s] === KPI-15 verification run 20261204T113815 ===
+[    0.00s] robots=150 operators=50 entities=200 duration=120.0s service_time=1.5s telemetry=1.0Hz
+[    1.02s] recorder subscribed to '#'
+[    1.02s] Mission Controller started as PID 11183 (separate OS process)
+[    9.38s] 150 simulated vehicles connected and subscribed (all SUBACKs in 0.04s)
+[    9.45s] 50 simulated human operators connected to the broker
+[    9.46s] C2 published 150 mission requests in 0.00s (100 patrol, 50 human-gated assessment)
+[   21.46s] 150/150 vehicles have received at least one task; 50 assessments waiting at their human-approval barrier
+[   21.61s] 50 operators issued 50 approvals concurrently in 0.15s
+[   34.66s] 50 missions paused and resumed by operators in 3.05s
+[   34.66s] holding steady state for 85s ...
+[  120.00s] Mission Controller process: {'VmRSS': '51472 kB', 'Threads': '204', 'cpu_seconds_user': 11.13, 'cpu_seconds_sys': 5.16}
+[  121.20s] stopping fleet, operators and Mission Controller
+[  227.95s] recorder captured 81102 MQTT messages -> events.csv
+[  227.95s] results_simulator_side.json written
+[  227.95s] === run complete: /home/claude/kpi15/logs/run_20261204T113815 ===

@@ -1,0 +1,58 @@
+{
+  "source": "events.csv (independent MQTT recording, broker-side)",
+  "window_s": 154.2,
+  "message_counts_by_kind": {
+    "kinematic_state": 10352,
+    "mission_request": 80,
+    "instruction_status": 9726,
+    "mission_status": 306,
+    "task_request": 4700,
+    "task_status": 13922,
+    "operator_command": 66,
+    "ptz_control": 104
+  },
+  "total_messages": 39256,
+  "entities_observed": {
+    "robots_that_received_tasks": 80,
+    "robots_seen_on_bus": 80,
+    "human_operators_that_issued_commands": 20,
+    "total": 100
+  },
+  "tasks": {
+    "task_requests_published": 4700,
+    "tasks_completed": 4606,
+    "tasks_still_open_at_end": 54,
+    "task_resends_after_resume": 20
+  },
+  "one_task_per_vehicle": {
+    "overlapping_task_pairs_detected": 0,
+    "examples": [],
+    "verdict": "HELD"
+  },
+  "concurrency": {
+    "peak_vehicles_with_task_in_flight": 80,
+    "peak_entities_engaged": 100
+  },
+  "throughput_steady_state": {
+    "window_s": [
+      10.0,
+      144.2
+    ],
+    "task_requests": 4550,
+    "task_requests_per_second": 33.9
+  },
+  "human_in_the_loop": {
+    "approve_commands": 26,
+    "approval_burst_s": 0.075,
+    "assessments_released_after_approval": 26,
+    "pause_commands": 20,
+    "resume_commands": 20
+  },
+  "mission_status_messages": {
+    "New": 80,
+    "Planned": 80,
+    "Running": 100,
+    "Completed": 26,
+    "Paused": 20
+  }
+}

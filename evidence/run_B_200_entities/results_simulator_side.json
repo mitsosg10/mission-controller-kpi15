@@ -1,0 +1,24 @@
+{
+  "run_id": "20261204T113815",
+  "entities": {
+    "robots": 150,
+    "operators": 50,
+    "total": 200
+  },
+  "robots_that_executed_tasks": 150,
+  "tasks_executed_total": 9584,
+  "max_concurrent_tasks_on_any_vehicle": 1,
+  "one_task_per_vehicle_violations": 0,
+  "violation_detail": [],
+  "task_resends_after_resume": 0,
+  "task_cancellations_on_pause": 50,
+  "peak_entities_engaged_sampled": 200,
+  "measurement_window_s": 227.9,
+  "mission_controller_process": {
+    "VmRSS": "51472 kB",
+    "Threads": "204",
+    "cpu_seconds_user": 11.13,
+    "cpu_seconds_sys": 5.16
+  },
+  "mqtt_messages_recorded": 81102
+}

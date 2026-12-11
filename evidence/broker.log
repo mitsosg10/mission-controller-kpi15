@@ -1,0 +1,1744 @@
+[2026-12-04 11:27:09,230] :: WARNING - Configuration parameter 'password-file' not found
+[2026-12-04 11:27:09,244] :: INFO - Listener 'default' bind to 127.0.0.1:1883 (max_connections=0)
+[2026-12-04 11:27:09,244] :: WARNING - 'sys_interval' key is not set or is None
+[2026-12-04 11:27:09,244] :: INFO - Starting session expiration monitor.
+[2026-12-04 11:27:15,081] :: INFO - Listener 'default': Connection acquired; 1/∞ connections in use
+[2026-12-04 11:27:15,081] :: INFO - Connection from 127.0.0.1:57701 on listener 'default'
+[2026-12-04 11:27:15,082] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:27:18,588] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:27:18,588] :: INFO - Listener 'default': Connection released; 0/∞ connections in use
+[2026-12-04 11:29:29,182] :: INFO - Listener 'default': Connection acquired; 1/∞ connections in use
+[2026-12-04 11:29:29,182] :: INFO - Connection from 127.0.0.1:51901 on listener 'default'
+[2026-12-04 11:29:29,183] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:29:30,339] :: INFO - Listener 'default': Connection acquired; 2/∞ connections in use
+[2026-12-04 11:29:30,339] :: INFO - Connection from 127.0.0.1:41523 on listener 'default'
+[2026-12-04 11:29:30,340] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:29:30,352] :: INFO - Listener 'default': Connection acquired; 3/∞ connections in use
+[2026-12-04 11:29:30,352] :: INFO - Connection from 127.0.0.1:43293 on listener 'default'
+[2026-12-04 11:29:30,356] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:29:38,184] :: INFO - Listener 'default': Connection acquired; 4/∞ connections in use
+[2026-12-04 11:29:38,184] :: INFO - Connection from 127.0.0.1:38485 on listener 'default'
+[2026-12-04 11:29:38,185] :: INFO - Listener 'default': Connection acquired; 5/∞ connections in use
+[2026-12-04 11:29:38,185] :: INFO - Connection from 127.0.0.1:54339 on listener 'default'
+[2026-12-04 11:29:38,185] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:29:38,186] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:29:38,187] :: INFO - Listener 'default': Connection acquired; 6/∞ connections in use
+[2026-12-04 11:29:38,188] :: INFO - Connection from 127.0.0.1:57035 on listener 'default'
+[2026-12-04 11:29:38,188] :: INFO - Listener 'default': Connection acquired; 7/∞ connections in use
+[2026-12-04 11:29:38,188] :: INFO - Connection from 127.0.0.1:46471 on listener 'default'
+[2026-12-04 11:29:38,188] :: INFO - Listener 'default': Connection acquired; 8/∞ connections in use
+[2026-12-04 11:29:38,188] :: INFO - Connection from 127.0.0.1:33537 on listener 'default'
+[2026-12-04 11:29:38,189] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:29:38,189] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:29:38,189] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:29:38,191] :: INFO - Listener 'default': Connection acquired; 9/∞ connections in use
+[2026-12-04 11:29:38,191] :: INFO - Connection from 127.0.0.1:36927 on listener 'default'
+[2026-12-04 11:29:38,191] :: INFO - Listener 'default': Connection acquired; 10/∞ connections in use
+[2026-12-04 11:29:38,191] :: INFO - Connection from 127.0.0.1:45019 on listener 'default'
+[2026-12-04 11:29:38,193] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:29:38,193] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:29:38,194] :: INFO - Listener 'default': Connection acquired; 11/∞ connections in use
+[2026-12-04 11:29:38,194] :: INFO - Connection from 127.0.0.1:38837 on listener 'default'
+[2026-12-04 11:29:38,194] :: INFO - Listener 'default': Connection acquired; 12/∞ connections in use
+[2026-12-04 11:29:38,194] :: INFO - Connection from 127.0.0.1:34617 on listener 'default'
+[2026-12-04 11:29:38,195] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:29:38,195] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:29:38,195] :: INFO - Listener 'default': Connection acquired; 13/∞ connections in use
+[2026-12-04 11:29:38,195] :: INFO - Connection from 127.0.0.1:47283 on listener 'default'
+[2026-12-04 11:29:38,196] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:30:11,258] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:30:11,258] :: INFO - Listener 'default': Connection released; 12/∞ connections in use
+[2026-12-04 11:30:11,271] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:30:11,271] :: INFO - Listener 'default': Connection released; 11/∞ connections in use
+[2026-12-04 11:30:12,203] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:30:12,203] :: INFO - Listener 'default': Connection released; 10/∞ connections in use
+[2026-12-04 11:30:12,270] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:30:12,270] :: INFO - Listener 'default': Connection released; 9/∞ connections in use
+[2026-12-04 11:30:12,367] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:30:12,368] :: INFO - Listener 'default': Connection released; 8/∞ connections in use
+[2026-12-04 11:30:13,202] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:30:13,202] :: INFO - Listener 'default': Connection released; 7/∞ connections in use
+[2026-12-04 11:30:13,209] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:30:13,210] :: INFO - Listener 'default': Connection released; 6/∞ connections in use
+[2026-12-04 11:30:14,211] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:30:14,211] :: INFO - Listener 'default': Connection released; 5/∞ connections in use
+[2026-12-04 11:30:15,213] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:30:15,213] :: INFO - Listener 'default': Connection released; 4/∞ connections in use
+[2026-12-04 11:30:15,235] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:30:15,235] :: INFO - Listener 'default': Connection released; 3/∞ connections in use
+[2026-12-04 11:30:24,381] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:30:24,381] :: INFO - Listener 'default': Connection released; 2/∞ connections in use
+[2026-12-04 11:30:25,383] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:30:25,383] :: INFO - Listener 'default': Connection released; 1/∞ connections in use
+[2026-12-04 11:30:27,388] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:30:27,388] :: INFO - Listener 'default': Connection released; 0/∞ connections in use
+[2026-12-04 11:31:20,028] :: INFO - Listener 'default': Connection acquired; 1/∞ connections in use
+[2026-12-04 11:31:20,028] :: INFO - Connection from 127.0.0.1:53169 on listener 'default'
+[2026-12-04 11:31:20,029] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:31:21,142] :: INFO - Listener 'default': Connection acquired; 2/∞ connections in use
+[2026-12-04 11:31:21,142] :: INFO - Connection from 127.0.0.1:37287 on listener 'default'
+[2026-12-04 11:31:21,143] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:31:21,147] :: INFO - Listener 'default': Connection acquired; 3/∞ connections in use
+[2026-12-04 11:31:21,147] :: INFO - Connection from 127.0.0.1:50417 on listener 'default'
+[2026-12-04 11:31:21,148] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:31:29,031] :: INFO - Listener 'default': Connection acquired; 4/∞ connections in use
+[2026-12-04 11:31:29,031] :: INFO - Connection from 127.0.0.1:47951 on listener 'default'
+[2026-12-04 11:31:29,032] :: INFO - Listener 'default': Connection acquired; 5/∞ connections in use
+[2026-12-04 11:31:29,034] :: INFO - Connection from 127.0.0.1:37253 on listener 'default'
+[2026-12-04 11:31:29,034] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:31:29,035] :: INFO - Listener 'default': Connection acquired; 6/∞ connections in use
+[2026-12-04 11:31:29,035] :: INFO - Connection from 127.0.0.1:41469 on listener 'default'
+[2026-12-04 11:31:29,035] :: INFO - Listener 'default': Connection acquired; 7/∞ connections in use
+[2026-12-04 11:31:29,035] :: INFO - Connection from 127.0.0.1:59139 on listener 'default'
+[2026-12-04 11:31:29,035] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:31:29,038] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:31:29,038] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:31:29,038] :: INFO - Listener 'default': Connection acquired; 8/∞ connections in use
+[2026-12-04 11:31:29,038] :: INFO - Connection from 127.0.0.1:59581 on listener 'default'
+[2026-12-04 11:31:29,039] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:31:29,041] :: INFO - Listener 'default': Connection acquired; 9/∞ connections in use
+[2026-12-04 11:31:29,041] :: INFO - Connection from 127.0.0.1:38515 on listener 'default'
+[2026-12-04 11:31:29,041] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:31:29,082] :: INFO - Listener 'default': Connection acquired; 10/∞ connections in use
+[2026-12-04 11:31:29,082] :: INFO - Connection from 127.0.0.1:34061 on listener 'default'
+[2026-12-04 11:31:29,083] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:31:29,083] :: INFO - Listener 'default': Connection acquired; 11/∞ connections in use
+[2026-12-04 11:31:29,083] :: INFO - Connection from 127.0.0.1:51937 on listener 'default'
+[2026-12-04 11:31:29,083] :: INFO - Listener 'default': Connection acquired; 12/∞ connections in use
+[2026-12-04 11:31:29,083] :: INFO - Connection from 127.0.0.1:33721 on listener 'default'
+[2026-12-04 11:31:29,084] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:31:29,084] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:31:29,085] :: INFO - Listener 'default': Connection acquired; 13/∞ connections in use
+[2026-12-04 11:31:29,085] :: INFO - Connection from 127.0.0.1:34263 on listener 'default'
+[2026-12-04 11:31:29,086] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:32:07,167] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:32:07,167] :: INFO - Listener 'default': Connection released; 12/∞ connections in use
+[2026-12-04 11:32:07,177] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:32:07,177] :: INFO - Listener 'default': Connection released; 11/∞ connections in use
+[2026-12-04 11:32:08,058] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:32:08,058] :: INFO - Listener 'default': Connection released; 10/∞ connections in use
+[2026-12-04 11:32:08,183] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:32:08,183] :: INFO - Listener 'default': Connection released; 9/∞ connections in use
+[2026-12-04 11:32:08,306] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:32:08,306] :: INFO - Listener 'default': Connection released; 8/∞ connections in use
+[2026-12-04 11:32:09,057] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:32:09,057] :: INFO - Listener 'default': Connection released; 7/∞ connections in use
+[2026-12-04 11:32:09,109] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:32:09,109] :: INFO - Listener 'default': Connection released; 6/∞ connections in use
+[2026-12-04 11:32:10,110] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:32:10,110] :: INFO - Listener 'default': Connection released; 5/∞ connections in use
+[2026-12-04 11:32:11,111] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:32:11,111] :: INFO - Listener 'default': Connection released; 4/∞ connections in use
+[2026-12-04 11:32:11,130] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:32:11,130] :: INFO - Listener 'default': Connection released; 3/∞ connections in use
+[2026-12-04 11:32:19,320] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:32:19,320] :: INFO - Listener 'default': Connection released; 2/∞ connections in use
+[2026-12-04 11:32:20,322] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:32:20,322] :: INFO - Listener 'default': Connection released; 1/∞ connections in use
+[2026-12-04 11:32:22,325] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:32:22,325] :: INFO - Listener 'default': Connection released; 0/∞ connections in use
+[2026-12-04 11:33:12,604] :: INFO - Listener 'default': Connection acquired; 1/∞ connections in use
+[2026-12-04 11:33:12,604] :: INFO - Connection from 127.0.0.1:37955 on listener 'default'
+[2026-12-04 11:33:12,605] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:33:13,700] :: INFO - Listener 'default': Connection acquired; 2/∞ connections in use
+[2026-12-04 11:33:13,700] :: INFO - Connection from 127.0.0.1:36243 on listener 'default'
+[2026-12-04 11:33:13,701] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:33:13,705] :: INFO - Listener 'default': Connection acquired; 3/∞ connections in use
+[2026-12-04 11:33:13,705] :: INFO - Connection from 127.0.0.1:49129 on listener 'default'
+[2026-12-04 11:33:13,705] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:33:21,608] :: INFO - Listener 'default': Connection acquired; 4/∞ connections in use
+[2026-12-04 11:33:21,608] :: INFO - Connection from 127.0.0.1:57483 on listener 'default'
+[2026-12-04 11:33:21,609] :: INFO - Listener 'default': Connection acquired; 5/∞ connections in use
+[2026-12-04 11:33:21,609] :: INFO - Connection from 127.0.0.1:52901 on listener 'default'
+[2026-12-04 11:33:21,609] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:33:21,610] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:33:21,610] :: INFO - Listener 'default': Connection acquired; 6/∞ connections in use
+[2026-12-04 11:33:21,610] :: INFO - Connection from 127.0.0.1:57997 on listener 'default'
+[2026-12-04 11:33:21,613] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:33:21,613] :: INFO - Listener 'default': Connection acquired; 7/∞ connections in use
+[2026-12-04 11:33:21,613] :: INFO - Connection from 127.0.0.1:46323 on listener 'default'
+[2026-12-04 11:33:21,613] :: INFO - Listener 'default': Connection acquired; 8/∞ connections in use
+[2026-12-04 11:33:21,613] :: INFO - Connection from 127.0.0.1:46149 on listener 'default'
+[2026-12-04 11:33:21,613] :: INFO - Listener 'default': Connection acquired; 9/∞ connections in use
+[2026-12-04 11:33:21,613] :: INFO - Connection from 127.0.0.1:51869 on listener 'default'
+[2026-12-04 11:33:21,615] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:33:21,615] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:33:21,615] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:33:21,654] :: INFO - Listener 'default': Connection acquired; 10/∞ connections in use
+[2026-12-04 11:33:21,654] :: INFO - Connection from 127.0.0.1:52481 on listener 'default'
+[2026-12-04 11:33:21,655] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:33:21,655] :: INFO - Listener 'default': Connection acquired; 11/∞ connections in use
+[2026-12-04 11:33:21,655] :: INFO - Connection from 127.0.0.1:55837 on listener 'default'
+[2026-12-04 11:33:21,655] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:33:21,656] :: INFO - Listener 'default': Connection acquired; 12/∞ connections in use
+[2026-12-04 11:33:21,656] :: INFO - Connection from 127.0.0.1:42451 on listener 'default'
+[2026-12-04 11:33:21,656] :: INFO - Listener 'default': Connection acquired; 13/∞ connections in use
+[2026-12-04 11:33:21,656] :: INFO - Connection from 127.0.0.1:37263 on listener 'default'
+[2026-12-04 11:33:21,657] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:33:21,657] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:33:59,720] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:33:59,720] :: INFO - Listener 'default': Connection released; 12/∞ connections in use
+[2026-12-04 11:33:59,725] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:33:59,726] :: INFO - Listener 'default': Connection released; 11/∞ connections in use
+[2026-12-04 11:34:00,629] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:34:00,629] :: INFO - Listener 'default': Connection released; 10/∞ connections in use
+[2026-12-04 11:34:00,728] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:34:00,728] :: INFO - Listener 'default': Connection released; 9/∞ connections in use
+[2026-12-04 11:34:00,847] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:34:00,848] :: INFO - Listener 'default': Connection released; 8/∞ connections in use
+[2026-12-04 11:34:01,629] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:34:01,629] :: INFO - Listener 'default': Connection released; 7/∞ connections in use
+[2026-12-04 11:34:01,679] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:34:01,679] :: INFO - Listener 'default': Connection released; 6/∞ connections in use
+[2026-12-04 11:34:02,680] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:34:02,680] :: INFO - Listener 'default': Connection released; 5/∞ connections in use
+[2026-12-04 11:34:03,683] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:34:03,683] :: INFO - Listener 'default': Connection released; 4/∞ connections in use
+[2026-12-04 11:34:03,700] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:34:03,700] :: INFO - Listener 'default': Connection released; 3/∞ connections in use
+[2026-12-04 11:34:11,862] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:34:11,862] :: INFO - Listener 'default': Connection released; 2/∞ connections in use
+[2026-12-04 11:34:12,863] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:34:12,863] :: INFO - Listener 'default': Connection released; 1/∞ connections in use
+[2026-12-04 11:34:14,868] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:34:14,868] :: INFO - Listener 'default': Connection released; 0/∞ connections in use
+[2026-12-04 11:35:00,895] :: INFO - Listener 'default': Connection acquired; 1/∞ connections in use
+[2026-12-04 11:35:00,895] :: INFO - Connection from 127.0.0.1:50819 on listener 'default'
+[2026-12-04 11:35:00,896] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:01,992] :: INFO - Listener 'default': Connection acquired; 2/∞ connections in use
+[2026-12-04 11:35:01,992] :: INFO - Connection from 127.0.0.1:60385 on listener 'default'
+[2026-12-04 11:35:01,993] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:01,997] :: INFO - Listener 'default': Connection acquired; 3/∞ connections in use
+[2026-12-04 11:35:01,997] :: INFO - Connection from 127.0.0.1:41461 on listener 'default'
+[2026-12-04 11:35:01,998] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:09,900] :: INFO - Listener 'default': Connection acquired; 4/∞ connections in use
+[2026-12-04 11:35:09,900] :: INFO - Connection from 127.0.0.1:46185 on listener 'default'
+[2026-12-04 11:35:09,901] :: INFO - Listener 'default': Connection acquired; 5/∞ connections in use
+[2026-12-04 11:35:09,901] :: INFO - Connection from 127.0.0.1:43321 on listener 'default'
+[2026-12-04 11:35:09,901] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:09,902] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:09,903] :: INFO - Listener 'default': Connection acquired; 6/∞ connections in use
+[2026-12-04 11:35:09,903] :: INFO - Connection from 127.0.0.1:46999 on listener 'default'
+[2026-12-04 11:35:09,904] :: INFO - Listener 'default': Connection acquired; 7/∞ connections in use
+[2026-12-04 11:35:09,904] :: INFO - Connection from 127.0.0.1:37781 on listener 'default'
+[2026-12-04 11:35:09,905] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:09,906] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:09,906] :: INFO - Listener 'default': Connection acquired; 8/∞ connections in use
+[2026-12-04 11:35:09,906] :: INFO - Connection from 127.0.0.1:58979 on listener 'default'
+[2026-12-04 11:35:09,907] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:09,908] :: INFO - Listener 'default': Connection acquired; 9/∞ connections in use
+[2026-12-04 11:35:09,908] :: INFO - Connection from 127.0.0.1:58307 on listener 'default'
+[2026-12-04 11:35:09,909] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:09,909] :: INFO - Listener 'default': Connection acquired; 10/∞ connections in use
+[2026-12-04 11:35:09,909] :: INFO - Connection from 127.0.0.1:37835 on listener 'default'
+[2026-12-04 11:35:09,910] :: INFO - Listener 'default': Connection acquired; 11/∞ connections in use
+[2026-12-04 11:35:09,910] :: INFO - Connection from 127.0.0.1:55867 on listener 'default'
+[2026-12-04 11:35:09,910] :: INFO - Listener 'default': Connection acquired; 12/∞ connections in use
+[2026-12-04 11:35:09,910] :: INFO - Connection from 127.0.0.1:57273 on listener 'default'
+[2026-12-04 11:35:09,911] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:09,912] :: INFO - Listener 'default': Connection acquired; 13/∞ connections in use
+[2026-12-04 11:35:09,912] :: INFO - Connection from 127.0.0.1:43369 on listener 'default'
+[2026-12-04 11:35:09,912] :: INFO - Listener 'default': Connection acquired; 14/∞ connections in use
+[2026-12-04 11:35:09,912] :: INFO - Connection from 127.0.0.1:40619 on listener 'default'
+[2026-12-04 11:35:09,912] :: INFO - Listener 'default': Connection acquired; 15/∞ connections in use
+[2026-12-04 11:35:09,912] :: INFO - Connection from 127.0.0.1:43201 on listener 'default'
+[2026-12-04 11:35:09,913] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:09,913] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:09,916] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:09,916] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:09,916] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:09,916] :: INFO - Listener 'default': Connection acquired; 16/∞ connections in use
+[2026-12-04 11:35:09,916] :: INFO - Connection from 127.0.0.1:60031 on listener 'default'
+[2026-12-04 11:35:09,918] :: INFO - Listener 'default': Connection acquired; 17/∞ connections in use
+[2026-12-04 11:35:09,918] :: INFO - Connection from 127.0.0.1:60729 on listener 'default'
+[2026-12-04 11:35:09,919] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:09,919] :: INFO - Listener 'default': Connection acquired; 18/∞ connections in use
+[2026-12-04 11:35:09,919] :: INFO - Connection from 127.0.0.1:57381 on listener 'default'
+[2026-12-04 11:35:09,921] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:09,922] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:09,922] :: INFO - Listener 'default': Connection acquired; 19/∞ connections in use
+[2026-12-04 11:35:09,922] :: INFO - Connection from 127.0.0.1:57975 on listener 'default'
+[2026-12-04 11:35:09,922] :: INFO - Listener 'default': Connection acquired; 20/∞ connections in use
+[2026-12-04 11:35:09,922] :: INFO - Connection from 127.0.0.1:41383 on listener 'default'
+[2026-12-04 11:35:09,924] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:09,925] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:09,925] :: INFO - Listener 'default': Connection acquired; 21/∞ connections in use
+[2026-12-04 11:35:09,925] :: INFO - Connection from 127.0.0.1:54523 on listener 'default'
+[2026-12-04 11:35:09,926] :: INFO - Listener 'default': Connection acquired; 22/∞ connections in use
+[2026-12-04 11:35:09,926] :: INFO - Connection from 127.0.0.1:60493 on listener 'default'
+[2026-12-04 11:35:09,927] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:09,927] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:09,937] :: INFO - Listener 'default': Connection acquired; 23/∞ connections in use
+[2026-12-04 11:35:09,937] :: INFO - Connection from 127.0.0.1:51963 on listener 'default'
+[2026-12-04 11:35:09,938] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:09,938] :: INFO - Listener 'default': Connection acquired; 24/∞ connections in use
+[2026-12-04 11:35:09,938] :: INFO - Connection from 127.0.0.1:55053 on listener 'default'
+[2026-12-04 11:35:09,938] :: INFO - Listener 'default': Connection acquired; 25/∞ connections in use
+[2026-12-04 11:35:09,938] :: INFO - Connection from 127.0.0.1:49033 on listener 'default'
+[2026-12-04 11:35:09,940] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:09,940] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:09,941] :: INFO - Listener 'default': Connection acquired; 26/∞ connections in use
+[2026-12-04 11:35:09,941] :: INFO - Connection from 127.0.0.1:33069 on listener 'default'
+[2026-12-04 11:35:09,942] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:09,944] :: INFO - Listener 'default': Connection acquired; 27/∞ connections in use
+[2026-12-04 11:35:09,944] :: INFO - Connection from 127.0.0.1:52531 on listener 'default'
+[2026-12-04 11:35:09,944] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:09,944] :: INFO - Listener 'default': Connection acquired; 28/∞ connections in use
+[2026-12-04 11:35:09,944] :: INFO - Connection from 127.0.0.1:38255 on listener 'default'
+[2026-12-04 11:35:09,945] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:09,947] :: INFO - Listener 'default': Connection acquired; 29/∞ connections in use
+[2026-12-04 11:35:09,947] :: INFO - Connection from 127.0.0.1:56893 on listener 'default'
+[2026-12-04 11:35:09,948] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:09,948] :: INFO - Listener 'default': Connection acquired; 30/∞ connections in use
+[2026-12-04 11:35:09,948] :: INFO - Connection from 127.0.0.1:52023 on listener 'default'
+[2026-12-04 11:35:09,948] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:09,949] :: INFO - Listener 'default': Connection acquired; 31/∞ connections in use
+[2026-12-04 11:35:09,949] :: INFO - Connection from 127.0.0.1:44913 on listener 'default'
+[2026-12-04 11:35:09,950] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:09,951] :: INFO - Listener 'default': Connection acquired; 32/∞ connections in use
+[2026-12-04 11:35:09,951] :: INFO - Connection from 127.0.0.1:44227 on listener 'default'
+[2026-12-04 11:35:09,952] :: INFO - Listener 'default': Connection acquired; 33/∞ connections in use
+[2026-12-04 11:35:09,952] :: INFO - Connection from 127.0.0.1:41505 on listener 'default'
+[2026-12-04 11:35:09,952] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:09,952] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:09,954] :: INFO - Listener 'default': Connection acquired; 34/∞ connections in use
+[2026-12-04 11:35:09,954] :: INFO - Connection from 127.0.0.1:43157 on listener 'default'
+[2026-12-04 11:35:09,955] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:09,956] :: INFO - Listener 'default': Connection acquired; 35/∞ connections in use
+[2026-12-04 11:35:09,957] :: INFO - Connection from 127.0.0.1:60307 on listener 'default'
+[2026-12-04 11:35:09,962] :: INFO - Listener 'default': Connection acquired; 36/∞ connections in use
+[2026-12-04 11:35:09,962] :: INFO - Connection from 127.0.0.1:57935 on listener 'default'
+[2026-12-04 11:35:09,962] :: INFO - Listener 'default': Connection acquired; 37/∞ connections in use
+[2026-12-04 11:35:09,962] :: INFO - Connection from 127.0.0.1:48369 on listener 'default'
+[2026-12-04 11:35:09,962] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:09,963] :: INFO - Listener 'default': Connection acquired; 38/∞ connections in use
+[2026-12-04 11:35:09,963] :: INFO - Connection from 127.0.0.1:36373 on listener 'default'
+[2026-12-04 11:35:09,963] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:09,963] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:09,964] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:09,965] :: INFO - Listener 'default': Connection acquired; 39/∞ connections in use
+[2026-12-04 11:35:09,966] :: INFO - Connection from 127.0.0.1:35207 on listener 'default'
+[2026-12-04 11:35:09,967] :: INFO - Listener 'default': Connection acquired; 40/∞ connections in use
+[2026-12-04 11:35:09,967] :: INFO - Connection from 127.0.0.1:60153 on listener 'default'
+[2026-12-04 11:35:09,967] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:09,968] :: INFO - Listener 'default': Connection acquired; 41/∞ connections in use
+[2026-12-04 11:35:09,968] :: INFO - Connection from 127.0.0.1:41435 on listener 'default'
+[2026-12-04 11:35:09,968] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:09,969] :: INFO - Listener 'default': Connection acquired; 42/∞ connections in use
+[2026-12-04 11:35:09,969] :: INFO - Connection from 127.0.0.1:56721 on listener 'default'
+[2026-12-04 11:35:09,970] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:09,970] :: INFO - Listener 'default': Connection acquired; 43/∞ connections in use
+[2026-12-04 11:35:09,970] :: INFO - Connection from 127.0.0.1:52541 on listener 'default'
+[2026-12-04 11:35:09,971] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:09,972] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:09,990] :: INFO - Listener 'default': Connection acquired; 44/∞ connections in use
+[2026-12-04 11:35:09,990] :: INFO - Connection from 127.0.0.1:50593 on listener 'default'
+[2026-12-04 11:35:09,991] :: INFO - Listener 'default': Connection acquired; 45/∞ connections in use
+[2026-12-04 11:35:09,991] :: INFO - Connection from 127.0.0.1:45991 on listener 'default'
+[2026-12-04 11:35:09,991] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:09,992] :: INFO - Listener 'default': Connection acquired; 46/∞ connections in use
+[2026-12-04 11:35:09,992] :: INFO - Connection from 127.0.0.1:46205 on listener 'default'
+[2026-12-04 11:35:09,993] :: INFO - Listener 'default': Connection acquired; 47/∞ connections in use
+[2026-12-04 11:35:09,993] :: INFO - Connection from 127.0.0.1:58243 on listener 'default'
+[2026-12-04 11:35:09,993] :: INFO - Listener 'default': Connection acquired; 48/∞ connections in use
+[2026-12-04 11:35:09,993] :: INFO - Connection from 127.0.0.1:46647 on listener 'default'
+[2026-12-04 11:35:09,993] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:09,994] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:09,995] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:09,995] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:09,995] :: INFO - Listener 'default': Connection acquired; 49/∞ connections in use
+[2026-12-04 11:35:09,995] :: INFO - Connection from 127.0.0.1:40859 on listener 'default'
+[2026-12-04 11:35:09,997] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:09,997] :: INFO - Listener 'default': Connection acquired; 50/∞ connections in use
+[2026-12-04 11:35:09,997] :: INFO - Connection from 127.0.0.1:57495 on listener 'default'
+[2026-12-04 11:35:09,998] :: INFO - Listener 'default': Connection acquired; 51/∞ connections in use
+[2026-12-04 11:35:09,998] :: INFO - Connection from 127.0.0.1:39225 on listener 'default'
+[2026-12-04 11:35:09,999] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:09,999] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:10,000] :: INFO - Listener 'default': Connection acquired; 52/∞ connections in use
+[2026-12-04 11:35:10,000] :: INFO - Connection from 127.0.0.1:60555 on listener 'default'
+[2026-12-04 11:35:10,000] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:10,001] :: INFO - Listener 'default': Connection acquired; 53/∞ connections in use
+[2026-12-04 11:35:10,001] :: INFO - Connection from 127.0.0.1:54813 on listener 'default'
+[2026-12-04 11:35:10,002] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:10,003] :: INFO - Listener 'default': Connection acquired; 54/∞ connections in use
+[2026-12-04 11:35:10,003] :: INFO - Connection from 127.0.0.1:39541 on listener 'default'
+[2026-12-04 11:35:10,003] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:10,004] :: INFO - Listener 'default': Connection acquired; 55/∞ connections in use
+[2026-12-04 11:35:10,005] :: INFO - Connection from 127.0.0.1:33695 on listener 'default'
+[2026-12-04 11:35:10,006] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:10,007] :: INFO - Listener 'default': Connection acquired; 56/∞ connections in use
+[2026-12-04 11:35:10,007] :: INFO - Connection from 127.0.0.1:56293 on listener 'default'
+[2026-12-04 11:35:10,007] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:10,009] :: INFO - Listener 'default': Connection acquired; 57/∞ connections in use
+[2026-12-04 11:35:10,009] :: INFO - Connection from 127.0.0.1:58149 on listener 'default'
+[2026-12-04 11:35:10,009] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:10,010] :: INFO - Listener 'default': Connection acquired; 58/∞ connections in use
+[2026-12-04 11:35:10,010] :: INFO - Connection from 127.0.0.1:49267 on listener 'default'
+[2026-12-04 11:35:10,011] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:10,012] :: INFO - Listener 'default': Connection acquired; 59/∞ connections in use
+[2026-12-04 11:35:10,012] :: INFO - Connection from 127.0.0.1:43127 on listener 'default'
+[2026-12-04 11:35:10,013] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:10,013] :: INFO - Listener 'default': Connection acquired; 60/∞ connections in use
+[2026-12-04 11:35:10,013] :: INFO - Connection from 127.0.0.1:40137 on listener 'default'
+[2026-12-04 11:35:10,014] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:10,014] :: INFO - Listener 'default': Connection acquired; 61/∞ connections in use
+[2026-12-04 11:35:10,015] :: INFO - Connection from 127.0.0.1:36307 on listener 'default'
+[2026-12-04 11:35:10,015] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:10,016] :: INFO - Listener 'default': Connection acquired; 62/∞ connections in use
+[2026-12-04 11:35:10,016] :: INFO - Connection from 127.0.0.1:48707 on listener 'default'
+[2026-12-04 11:35:10,017] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:10,018] :: INFO - Listener 'default': Connection acquired; 63/∞ connections in use
+[2026-12-04 11:35:10,018] :: INFO - Connection from 127.0.0.1:44703 on listener 'default'
+[2026-12-04 11:35:10,019] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:10,020] :: INFO - Listener 'default': Connection acquired; 64/∞ connections in use
+[2026-12-04 11:35:10,020] :: INFO - Connection from 127.0.0.1:33813 on listener 'default'
+[2026-12-04 11:35:10,021] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:10,021] :: INFO - Listener 'default': Connection acquired; 65/∞ connections in use
+[2026-12-04 11:35:10,021] :: INFO - Connection from 127.0.0.1:40927 on listener 'default'
+[2026-12-04 11:35:10,022] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:10,023] :: INFO - Listener 'default': Connection acquired; 66/∞ connections in use
+[2026-12-04 11:35:10,023] :: INFO - Connection from 127.0.0.1:52179 on listener 'default'
+[2026-12-04 11:35:10,023] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:10,024] :: INFO - Listener 'default': Connection acquired; 67/∞ connections in use
+[2026-12-04 11:35:10,024] :: INFO - Connection from 127.0.0.1:36577 on listener 'default'
+[2026-12-04 11:35:10,025] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:10,026] :: INFO - Listener 'default': Connection acquired; 68/∞ connections in use
+[2026-12-04 11:35:10,026] :: INFO - Connection from 127.0.0.1:48419 on listener 'default'
+[2026-12-04 11:35:10,027] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:10,028] :: INFO - Listener 'default': Connection acquired; 69/∞ connections in use
+[2026-12-04 11:35:10,028] :: INFO - Connection from 127.0.0.1:43183 on listener 'default'
+[2026-12-04 11:35:10,028] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:10,030] :: INFO - Listener 'default': Connection acquired; 70/∞ connections in use
+[2026-12-04 11:35:10,030] :: INFO - Connection from 127.0.0.1:35439 on listener 'default'
+[2026-12-04 11:35:10,031] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:10,031] :: INFO - Listener 'default': Connection acquired; 71/∞ connections in use
+[2026-12-04 11:35:10,031] :: INFO - Connection from 127.0.0.1:43395 on listener 'default'
+[2026-12-04 11:35:10,032] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:10,033] :: INFO - Listener 'default': Connection acquired; 72/∞ connections in use
+[2026-12-04 11:35:10,033] :: INFO - Connection from 127.0.0.1:37473 on listener 'default'
+[2026-12-04 11:35:10,034] :: INFO - Listener 'default': Connection acquired; 73/∞ connections in use
+[2026-12-04 11:35:10,034] :: INFO - Connection from 127.0.0.1:58193 on listener 'default'
+[2026-12-04 11:35:10,034] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:10,035] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:10,036] :: INFO - Listener 'default': Connection acquired; 74/∞ connections in use
+[2026-12-04 11:35:10,036] :: INFO - Connection from 127.0.0.1:53273 on listener 'default'
+[2026-12-04 11:35:10,036] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:10,037] :: INFO - Listener 'default': Connection acquired; 75/∞ connections in use
+[2026-12-04 11:35:10,037] :: INFO - Connection from 127.0.0.1:49015 on listener 'default'
+[2026-12-04 11:35:10,038] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:10,039] :: INFO - Listener 'default': Connection acquired; 76/∞ connections in use
+[2026-12-04 11:35:10,039] :: INFO - Connection from 127.0.0.1:32815 on listener 'default'
+[2026-12-04 11:35:10,040] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:10,041] :: INFO - Listener 'default': Connection acquired; 77/∞ connections in use
+[2026-12-04 11:35:10,041] :: INFO - Connection from 127.0.0.1:38759 on listener 'default'
+[2026-12-04 11:35:10,042] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:10,042] :: INFO - Listener 'default': Connection acquired; 78/∞ connections in use
+[2026-12-04 11:35:10,042] :: INFO - Connection from 127.0.0.1:54489 on listener 'default'
+[2026-12-04 11:35:10,043] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:10,045] :: INFO - Listener 'default': Connection acquired; 79/∞ connections in use
+[2026-12-04 11:35:10,045] :: INFO - Connection from 127.0.0.1:34449 on listener 'default'
+[2026-12-04 11:35:10,045] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:10,047] :: INFO - Listener 'default': Connection acquired; 80/∞ connections in use
+[2026-12-04 11:35:10,047] :: INFO - Connection from 127.0.0.1:60789 on listener 'default'
+[2026-12-04 11:35:10,048] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:10,048] :: INFO - Listener 'default': Connection acquired; 81/∞ connections in use
+[2026-12-04 11:35:10,048] :: INFO - Connection from 127.0.0.1:47053 on listener 'default'
+[2026-12-04 11:35:10,049] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:10,049] :: INFO - Listener 'default': Connection acquired; 82/∞ connections in use
+[2026-12-04 11:35:10,050] :: INFO - Connection from 127.0.0.1:51977 on listener 'default'
+[2026-12-04 11:35:10,050] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:10,052] :: INFO - Listener 'default': Connection acquired; 83/∞ connections in use
+[2026-12-04 11:35:10,052] :: INFO - Connection from 127.0.0.1:54079 on listener 'default'
+[2026-12-04 11:35:10,052] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:10,094] :: INFO - Listener 'default': Connection acquired; 84/∞ connections in use
+[2026-12-04 11:35:10,094] :: INFO - Connection from 127.0.0.1:43029 on listener 'default'
+[2026-12-04 11:35:10,094] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:10,094] :: INFO - Listener 'default': Connection acquired; 85/∞ connections in use
+[2026-12-04 11:35:10,094] :: INFO - Connection from 127.0.0.1:53145 on listener 'default'
+[2026-12-04 11:35:10,095] :: INFO - Listener 'default': Connection acquired; 86/∞ connections in use
+[2026-12-04 11:35:10,095] :: INFO - Connection from 127.0.0.1:49593 on listener 'default'
+[2026-12-04 11:35:10,095] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:10,096] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:10,105] :: INFO - Listener 'default': Connection acquired; 87/∞ connections in use
+[2026-12-04 11:35:10,106] :: INFO - Connection from 127.0.0.1:52435 on listener 'default'
+[2026-12-04 11:35:10,107] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:10,107] :: INFO - Listener 'default': Connection acquired; 88/∞ connections in use
+[2026-12-04 11:35:10,107] :: INFO - Connection from 127.0.0.1:60829 on listener 'default'
+[2026-12-04 11:35:10,107] :: INFO - Listener 'default': Connection acquired; 89/∞ connections in use
+[2026-12-04 11:35:10,107] :: INFO - Connection from 127.0.0.1:49337 on listener 'default'
+[2026-12-04 11:35:10,107] :: INFO - Listener 'default': Connection acquired; 90/∞ connections in use
+[2026-12-04 11:35:10,107] :: INFO - Connection from 127.0.0.1:35255 on listener 'default'
+[2026-12-04 11:35:10,108] :: INFO - Listener 'default': Connection acquired; 91/∞ connections in use
+[2026-12-04 11:35:10,108] :: INFO - Connection from 127.0.0.1:36509 on listener 'default'
+[2026-12-04 11:35:10,108] :: INFO - Listener 'default': Connection acquired; 92/∞ connections in use
+[2026-12-04 11:35:10,108] :: INFO - Connection from 127.0.0.1:37817 on listener 'default'
+[2026-12-04 11:35:10,108] :: INFO - Listener 'default': Connection acquired; 93/∞ connections in use
+[2026-12-04 11:35:10,108] :: INFO - Connection from 127.0.0.1:49543 on listener 'default'
+[2026-12-04 11:35:10,108] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:10,108] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:10,109] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:10,110] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:10,110] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:10,110] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:10,110] :: INFO - Listener 'default': Connection acquired; 94/∞ connections in use
+[2026-12-04 11:35:10,110] :: INFO - Connection from 127.0.0.1:40127 on listener 'default'
+[2026-12-04 11:35:10,111] :: INFO - Listener 'default': Connection acquired; 95/∞ connections in use
+[2026-12-04 11:35:10,111] :: INFO - Connection from 127.0.0.1:54381 on listener 'default'
+[2026-12-04 11:35:10,112] :: INFO - Listener 'default': Connection acquired; 96/∞ connections in use
+[2026-12-04 11:35:10,112] :: INFO - Connection from 127.0.0.1:50067 on listener 'default'
+[2026-12-04 11:35:10,112] :: INFO - Listener 'default': Connection acquired; 97/∞ connections in use
+[2026-12-04 11:35:10,112] :: INFO - Connection from 127.0.0.1:55519 on listener 'default'
+[2026-12-04 11:35:10,112] :: INFO - Listener 'default': Connection acquired; 98/∞ connections in use
+[2026-12-04 11:35:10,112] :: INFO - Connection from 127.0.0.1:45133 on listener 'default'
+[2026-12-04 11:35:10,112] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:10,112] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:10,113] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:10,113] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:10,113] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:10,113] :: INFO - Listener 'default': Connection acquired; 99/∞ connections in use
+[2026-12-04 11:35:10,113] :: INFO - Connection from 127.0.0.1:47637 on listener 'default'
+[2026-12-04 11:35:10,114] :: INFO - Listener 'default': Connection acquired; 100/∞ connections in use
+[2026-12-04 11:35:10,114] :: INFO - Connection from 127.0.0.1:46929 on listener 'default'
+[2026-12-04 11:35:10,115] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:10,115] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:10,115] :: INFO - Listener 'default': Connection acquired; 101/∞ connections in use
+[2026-12-04 11:35:10,116] :: INFO - Connection from 127.0.0.1:34517 on listener 'default'
+[2026-12-04 11:35:10,116] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:10,117] :: INFO - Listener 'default': Connection acquired; 102/∞ connections in use
+[2026-12-04 11:35:10,117] :: INFO - Connection from 127.0.0.1:35129 on listener 'default'
+[2026-12-04 11:35:10,117] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:10,117] :: INFO - Listener 'default': Connection acquired; 103/∞ connections in use
+[2026-12-04 11:35:10,117] :: INFO - Connection from 127.0.0.1:35997 on listener 'default'
+[2026-12-04 11:35:10,118] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:35:10,118] :: INFO - Listener 'default': Connection acquired; 104/∞ connections in use
+[2026-12-04 11:35:10,119] :: INFO - Connection from 127.0.0.1:53173 on listener 'default'
+[2026-12-04 11:35:10,119] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:37:02,510] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:02,510] :: INFO - Listener 'default': Connection released; 103/∞ connections in use
+[2026-12-04 11:37:02,524] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:02,524] :: INFO - Listener 'default': Connection released; 102/∞ connections in use
+[2026-12-04 11:37:02,964] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:02,965] :: INFO - Listener 'default': Connection released; 101/∞ connections in use
+[2026-12-04 11:37:03,603] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:03,603] :: INFO - Listener 'default': Connection released; 100/∞ connections in use
+[2026-12-04 11:37:03,974] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:03,974] :: INFO - Listener 'default': Connection released; 99/∞ connections in use
+[2026-12-04 11:37:04,950] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:04,951] :: INFO - Listener 'default': Connection released; 98/∞ connections in use
+[2026-12-04 11:37:05,116] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:05,116] :: INFO - Listener 'default': Connection released; 97/∞ connections in use
+[2026-12-04 11:37:05,564] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:05,564] :: INFO - Listener 'default': Connection released; 96/∞ connections in use
+[2026-12-04 11:37:05,966] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:05,966] :: INFO - Listener 'default': Connection released; 95/∞ connections in use
+[2026-12-04 11:37:06,957] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:06,957] :: INFO - Listener 'default': Connection released; 94/∞ connections in use
+[2026-12-04 11:37:06,975] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:06,975] :: INFO - Listener 'default': Connection released; 93/∞ connections in use
+[2026-12-04 11:37:07,970] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:07,970] :: INFO - Listener 'default': Connection released; 92/∞ connections in use
+[2026-12-04 11:37:08,628] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:08,628] :: INFO - Listener 'default': Connection released; 91/∞ connections in use
+[2026-12-04 11:37:09,602] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:09,602] :: INFO - Listener 'default': Connection released; 90/∞ connections in use
+[2026-12-04 11:37:09,973] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:09,973] :: INFO - Listener 'default': Connection released; 89/∞ connections in use
+[2026-12-04 11:37:10,119] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:10,120] :: INFO - Listener 'default': Connection released; 88/∞ connections in use
+[2026-12-04 11:37:10,143] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:10,143] :: INFO - Listener 'default': Connection released; 87/∞ connections in use
+[2026-12-04 11:37:10,974] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:10,974] :: INFO - Listener 'default': Connection released; 86/∞ connections in use
+[2026-12-04 11:37:11,129] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:11,129] :: INFO - Listener 'default': Connection released; 85/∞ connections in use
+[2026-12-04 11:37:11,665] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:11,665] :: INFO - Listener 'default': Connection released; 84/∞ connections in use
+[2026-12-04 11:37:11,986] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:11,986] :: INFO - Listener 'default': Connection released; 83/∞ connections in use
+[2026-12-04 11:37:12,982] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:12,982] :: INFO - Listener 'default': Connection released; 82/∞ connections in use
+[2026-12-04 11:37:12,985] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:12,985] :: INFO - Listener 'default': Connection released; 81/∞ connections in use
+[2026-12-04 11:37:12,987] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:12,988] :: INFO - Listener 'default': Connection released; 80/∞ connections in use
+[2026-12-04 11:37:13,181] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:13,181] :: INFO - Listener 'default': Connection released; 79/∞ connections in use
+[2026-12-04 11:37:13,199] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:13,199] :: INFO - Listener 'default': Connection released; 78/∞ connections in use
+[2026-12-04 11:37:13,987] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:13,987] :: INFO - Listener 'default': Connection released; 77/∞ connections in use
+[2026-12-04 11:37:14,236] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:14,237] :: INFO - Listener 'default': Connection released; 76/∞ connections in use
+[2026-12-04 11:37:14,691] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:14,691] :: INFO - Listener 'default': Connection released; 75/∞ connections in use
+[2026-12-04 11:37:15,001] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:15,002] :: INFO - Listener 'default': Connection released; 74/∞ connections in use
+[2026-12-04 11:37:15,214] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:15,214] :: INFO - Listener 'default': Connection released; 73/∞ connections in use
+[2026-12-04 11:37:15,270] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:15,270] :: INFO - Listener 'default': Connection released; 72/∞ connections in use
+[2026-12-04 11:37:16,001] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:16,002] :: INFO - Listener 'default': Connection released; 71/∞ connections in use
+[2026-12-04 11:37:16,299] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:16,299] :: INFO - Listener 'default': Connection released; 70/∞ connections in use
+[2026-12-04 11:37:16,721] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:16,721] :: INFO - Listener 'default': Connection released; 69/∞ connections in use
+[2026-12-04 11:37:17,006] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:17,007] :: INFO - Listener 'default': Connection released; 68/∞ connections in use
+[2026-12-04 11:37:17,790] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:17,790] :: INFO - Listener 'default': Connection released; 67/∞ connections in use
+[2026-12-04 11:37:18,007] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:18,007] :: INFO - Listener 'default': Connection released; 66/∞ connections in use
+[2026-12-04 11:37:18,013] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:18,014] :: INFO - Listener 'default': Connection released; 65/∞ connections in use
+[2026-12-04 11:37:18,033] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:18,033] :: INFO - Listener 'default': Connection released; 64/∞ connections in use
+[2026-12-04 11:37:18,039] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:18,040] :: INFO - Listener 'default': Connection released; 63/∞ connections in use
+[2026-12-04 11:37:18,041] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:18,041] :: INFO - Listener 'default': Connection released; 62/∞ connections in use
+[2026-12-04 11:37:18,359] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:18,359] :: INFO - Listener 'default': Connection released; 61/∞ connections in use
+[2026-12-04 11:37:19,310] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:19,310] :: INFO - Listener 'default': Connection released; 60/∞ connections in use
+[2026-12-04 11:37:20,044] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:20,044] :: INFO - Listener 'default': Connection released; 59/∞ connections in use
+[2026-12-04 11:37:21,039] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:21,039] :: INFO - Listener 'default': Connection released; 58/∞ connections in use
+[2026-12-04 11:37:21,355] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:21,355] :: INFO - Listener 'default': Connection released; 57/∞ connections in use
+[2026-12-04 11:37:22,045] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:22,046] :: INFO - Listener 'default': Connection released; 56/∞ connections in use
+[2026-12-04 11:37:22,881] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:22,881] :: INFO - Listener 'default': Connection released; 55/∞ connections in use
+[2026-12-04 11:37:23,882] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:23,882] :: INFO - Listener 'default': Connection released; 54/∞ connections in use
+[2026-12-04 11:37:24,050] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:24,050] :: INFO - Listener 'default': Connection released; 53/∞ connections in use
+[2026-12-04 11:37:24,051] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:24,051] :: INFO - Listener 'default': Connection released; 52/∞ connections in use
+[2026-12-04 11:37:24,399] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:24,400] :: INFO - Listener 'default': Connection released; 51/∞ connections in use
+[2026-12-04 11:37:25,060] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:25,060] :: INFO - Listener 'default': Connection released; 50/∞ connections in use
+[2026-12-04 11:37:25,451] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:25,451] :: INFO - Listener 'default': Connection released; 49/∞ connections in use
+[2026-12-04 11:37:25,913] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:25,914] :: INFO - Listener 'default': Connection released; 48/∞ connections in use
+[2026-12-04 11:37:26,072] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:26,072] :: INFO - Listener 'default': Connection released; 47/∞ connections in use
+[2026-12-04 11:37:27,058] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:27,058] :: INFO - Listener 'default': Connection released; 46/∞ connections in use
+[2026-12-04 11:37:27,064] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:27,064] :: INFO - Listener 'default': Connection released; 45/∞ connections in use
+[2026-12-04 11:37:28,064] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:28,064] :: INFO - Listener 'default': Connection released; 44/∞ connections in use
+[2026-12-04 11:37:28,451] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:28,451] :: INFO - Listener 'default': Connection released; 43/∞ connections in use
+[2026-12-04 11:37:28,997] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:28,997] :: INFO - Listener 'default': Connection released; 42/∞ connections in use
+[2026-12-04 11:37:29,068] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:29,068] :: INFO - Listener 'default': Connection released; 41/∞ connections in use
+[2026-12-04 11:37:29,991] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:29,991] :: INFO - Listener 'default': Connection released; 40/∞ connections in use
+[2026-12-04 11:37:30,072] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:30,072] :: INFO - Listener 'default': Connection released; 39/∞ connections in use
+[2026-12-04 11:37:30,085] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:30,085] :: INFO - Listener 'default': Connection released; 38/∞ connections in use
+[2026-12-04 11:37:30,512] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:30,512] :: INFO - Listener 'default': Connection released; 37/∞ connections in use
+[2026-12-04 11:37:30,542] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:30,542] :: INFO - Listener 'default': Connection released; 36/∞ connections in use
+[2026-12-04 11:37:31,084] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:31,085] :: INFO - Listener 'default': Connection released; 35/∞ connections in use
+[2026-12-04 11:37:31,615] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:31,615] :: INFO - Listener 'default': Connection released; 34/∞ connections in use
+[2026-12-04 11:37:32,025] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:32,025] :: INFO - Listener 'default': Connection released; 33/∞ connections in use
+[2026-12-04 11:37:32,088] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:32,088] :: INFO - Listener 'default': Connection released; 32/∞ connections in use
+[2026-12-04 11:37:33,087] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:33,087] :: INFO - Listener 'default': Connection released; 31/∞ connections in use
+[2026-12-04 11:37:33,567] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:33,567] :: INFO - Listener 'default': Connection released; 30/∞ connections in use
+[2026-12-04 11:37:34,106] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:34,106] :: INFO - Listener 'default': Connection released; 29/∞ connections in use
+[2026-12-04 11:37:35,052] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:35,052] :: INFO - Listener 'default': Connection released; 28/∞ connections in use
+[2026-12-04 11:37:35,060] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:35,060] :: INFO - Listener 'default': Connection released; 27/∞ connections in use
+[2026-12-04 11:37:35,094] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:35,094] :: INFO - Listener 'default': Connection released; 26/∞ connections in use
+[2026-12-04 11:37:36,050] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:36,050] :: INFO - Listener 'default': Connection released; 25/∞ connections in use
+[2026-12-04 11:37:36,131] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:36,131] :: INFO - Listener 'default': Connection released; 24/∞ connections in use
+[2026-12-04 11:37:36,317] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:36,317] :: INFO - Listener 'default': Connection released; 23/∞ connections in use
+[2026-12-04 11:37:36,324] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:36,324] :: INFO - Listener 'default': Connection released; 22/∞ connections in use
+[2026-12-04 11:37:37,319] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:37,319] :: INFO - Listener 'default': Connection released; 21/∞ connections in use
+[2026-12-04 11:37:37,323] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:37,323] :: INFO - Listener 'default': Connection released; 20/∞ connections in use
+[2026-12-04 11:37:37,324] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:37,324] :: INFO - Listener 'default': Connection released; 19/∞ connections in use
+[2026-12-04 11:37:37,326] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:37,326] :: INFO - Listener 'default': Connection released; 18/∞ connections in use
+[2026-12-04 11:37:38,319] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:38,319] :: INFO - Listener 'default': Connection released; 17/∞ connections in use
+[2026-12-04 11:37:38,324] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:38,324] :: INFO - Listener 'default': Connection released; 16/∞ connections in use
+[2026-12-04 11:37:38,325] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:38,325] :: INFO - Listener 'default': Connection released; 15/∞ connections in use
+[2026-12-04 11:37:39,319] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:39,319] :: INFO - Listener 'default': Connection released; 14/∞ connections in use
+[2026-12-04 11:37:39,326] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:39,327] :: INFO - Listener 'default': Connection released; 13/∞ connections in use
+[2026-12-04 11:37:40,326] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:40,326] :: INFO - Listener 'default': Connection released; 12/∞ connections in use
+[2026-12-04 11:37:40,326] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:40,326] :: INFO - Listener 'default': Connection released; 11/∞ connections in use
+[2026-12-04 11:37:41,321] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:41,321] :: INFO - Listener 'default': Connection released; 10/∞ connections in use
+[2026-12-04 11:37:41,325] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:41,325] :: INFO - Listener 'default': Connection released; 9/∞ connections in use
+[2026-12-04 11:37:41,326] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:41,326] :: INFO - Listener 'default': Connection released; 8/∞ connections in use
+[2026-12-04 11:37:42,327] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:42,327] :: INFO - Listener 'default': Connection released; 7/∞ connections in use
+[2026-12-04 11:37:43,324] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:43,324] :: INFO - Listener 'default': Connection released; 6/∞ connections in use
+[2026-12-04 11:37:43,329] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:43,329] :: INFO - Listener 'default': Connection released; 5/∞ connections in use
+[2026-12-04 11:37:44,330] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:44,330] :: INFO - Listener 'default': Connection released; 4/∞ connections in use
+[2026-12-04 11:37:45,300] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:37:45,300] :: INFO - Listener 'default': Connection released; 3/∞ connections in use
+[2026-12-04 11:38:00,303] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:38:00,303] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:38:00,303] :: INFO - Listener 'default': Connection released; 2/∞ connections in use
+[2026-12-04 11:38:00,303] :: INFO - Listener 'default': Connection released; 1/∞ connections in use
+[2026-12-04 11:38:02,161] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:38:02,161] :: INFO - Listener 'default': Connection released; 0/∞ connections in use
+[2026-12-04 11:38:15,758] :: INFO - Listener 'default': Connection acquired; 1/∞ connections in use
+[2026-12-04 11:38:15,758] :: INFO - Connection from 127.0.0.1:48249 on listener 'default'
+[2026-12-04 11:38:15,759] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:16,895] :: INFO - Listener 'default': Connection acquired; 2/∞ connections in use
+[2026-12-04 11:38:16,895] :: INFO - Connection from 127.0.0.1:49529 on listener 'default'
+[2026-12-04 11:38:16,896] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:16,901] :: INFO - Listener 'default': Connection acquired; 3/∞ connections in use
+[2026-12-04 11:38:16,901] :: INFO - Connection from 127.0.0.1:46615 on listener 'default'
+[2026-12-04 11:38:16,902] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,763] :: INFO - Listener 'default': Connection acquired; 4/∞ connections in use
+[2026-12-04 11:38:24,763] :: INFO - Connection from 127.0.0.1:51117 on listener 'default'
+[2026-12-04 11:38:24,764] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,764] :: INFO - Listener 'default': Connection acquired; 5/∞ connections in use
+[2026-12-04 11:38:24,764] :: INFO - Connection from 127.0.0.1:52633 on listener 'default'
+[2026-12-04 11:38:24,765] :: INFO - Listener 'default': Connection acquired; 6/∞ connections in use
+[2026-12-04 11:38:24,765] :: INFO - Connection from 127.0.0.1:32967 on listener 'default'
+[2026-12-04 11:38:24,766] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,766] :: INFO - Listener 'default': Connection acquired; 7/∞ connections in use
+[2026-12-04 11:38:24,766] :: INFO - Connection from 127.0.0.1:53565 on listener 'default'
+[2026-12-04 11:38:24,769] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,769] :: INFO - Listener 'default': Connection acquired; 8/∞ connections in use
+[2026-12-04 11:38:24,769] :: INFO - Connection from 127.0.0.1:47423 on listener 'default'
+[2026-12-04 11:38:24,770] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,771] :: INFO - Listener 'default': Connection acquired; 9/∞ connections in use
+[2026-12-04 11:38:24,771] :: INFO - Connection from 127.0.0.1:54621 on listener 'default'
+[2026-12-04 11:38:24,771] :: INFO - Listener 'default': Connection acquired; 10/∞ connections in use
+[2026-12-04 11:38:24,771] :: INFO - Connection from 127.0.0.1:54977 on listener 'default'
+[2026-12-04 11:38:24,773] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,773] :: INFO - Listener 'default': Connection acquired; 11/∞ connections in use
+[2026-12-04 11:38:24,773] :: INFO - Connection from 127.0.0.1:60985 on listener 'default'
+[2026-12-04 11:38:24,774] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,774] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,775] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,776] :: INFO - Listener 'default': Connection acquired; 12/∞ connections in use
+[2026-12-04 11:38:24,776] :: INFO - Connection from 127.0.0.1:42795 on listener 'default'
+[2026-12-04 11:38:24,778] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,778] :: INFO - Listener 'default': Connection acquired; 13/∞ connections in use
+[2026-12-04 11:38:24,778] :: INFO - Connection from 127.0.0.1:33523 on listener 'default'
+[2026-12-04 11:38:24,781] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,781] :: INFO - Listener 'default': Connection acquired; 14/∞ connections in use
+[2026-12-04 11:38:24,781] :: INFO - Connection from 127.0.0.1:36777 on listener 'default'
+[2026-12-04 11:38:24,782] :: INFO - Listener 'default': Connection acquired; 15/∞ connections in use
+[2026-12-04 11:38:24,782] :: INFO - Connection from 127.0.0.1:50169 on listener 'default'
+[2026-12-04 11:38:24,783] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,784] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,785] :: INFO - Listener 'default': Connection acquired; 16/∞ connections in use
+[2026-12-04 11:38:24,785] :: INFO - Connection from 127.0.0.1:45581 on listener 'default'
+[2026-12-04 11:38:24,785] :: INFO - Listener 'default': Connection acquired; 17/∞ connections in use
+[2026-12-04 11:38:24,785] :: INFO - Connection from 127.0.0.1:49121 on listener 'default'
+[2026-12-04 11:38:24,787] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,788] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,790] :: INFO - Listener 'default': Connection acquired; 18/∞ connections in use
+[2026-12-04 11:38:24,790] :: INFO - Connection from 127.0.0.1:60323 on listener 'default'
+[2026-12-04 11:38:24,792] :: INFO - Listener 'default': Connection acquired; 19/∞ connections in use
+[2026-12-04 11:38:24,792] :: INFO - Connection from 127.0.0.1:56669 on listener 'default'
+[2026-12-04 11:38:24,792] :: INFO - Listener 'default': Connection acquired; 20/∞ connections in use
+[2026-12-04 11:38:24,792] :: INFO - Connection from 127.0.0.1:55477 on listener 'default'
+[2026-12-04 11:38:24,794] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,794] :: INFO - Listener 'default': Connection acquired; 21/∞ connections in use
+[2026-12-04 11:38:24,794] :: INFO - Connection from 127.0.0.1:45137 on listener 'default'
+[2026-12-04 11:38:24,795] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,795] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,797] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,799] :: INFO - Listener 'default': Connection acquired; 22/∞ connections in use
+[2026-12-04 11:38:24,799] :: INFO - Connection from 127.0.0.1:51421 on listener 'default'
+[2026-12-04 11:38:24,800] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,818] :: INFO - Listener 'default': Connection acquired; 23/∞ connections in use
+[2026-12-04 11:38:24,818] :: INFO - Connection from 127.0.0.1:46125 on listener 'default'
+[2026-12-04 11:38:24,819] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,821] :: INFO - Listener 'default': Connection acquired; 24/∞ connections in use
+[2026-12-04 11:38:24,821] :: INFO - Connection from 127.0.0.1:40679 on listener 'default'
+[2026-12-04 11:38:24,822] :: INFO - Listener 'default': Connection acquired; 25/∞ connections in use
+[2026-12-04 11:38:24,822] :: INFO - Connection from 127.0.0.1:35839 on listener 'default'
+[2026-12-04 11:38:24,823] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,825] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,825] :: INFO - Listener 'default': Connection acquired; 26/∞ connections in use
+[2026-12-04 11:38:24,825] :: INFO - Connection from 127.0.0.1:36701 on listener 'default'
+[2026-12-04 11:38:24,827] :: INFO - Listener 'default': Connection acquired; 27/∞ connections in use
+[2026-12-04 11:38:24,827] :: INFO - Connection from 127.0.0.1:44219 on listener 'default'
+[2026-12-04 11:38:24,827] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,829] :: INFO - Listener 'default': Connection acquired; 28/∞ connections in use
+[2026-12-04 11:38:24,829] :: INFO - Connection from 127.0.0.1:35005 on listener 'default'
+[2026-12-04 11:38:24,829] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,831] :: INFO - Listener 'default': Connection acquired; 29/∞ connections in use
+[2026-12-04 11:38:24,831] :: INFO - Connection from 127.0.0.1:48771 on listener 'default'
+[2026-12-04 11:38:24,831] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,833] :: INFO - Listener 'default': Connection acquired; 30/∞ connections in use
+[2026-12-04 11:38:24,833] :: INFO - Connection from 127.0.0.1:45135 on listener 'default'
+[2026-12-04 11:38:24,833] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,834] :: INFO - Listener 'default': Connection acquired; 31/∞ connections in use
+[2026-12-04 11:38:24,834] :: INFO - Connection from 127.0.0.1:59653 on listener 'default'
+[2026-12-04 11:38:24,835] :: INFO - Listener 'default': Connection acquired; 32/∞ connections in use
+[2026-12-04 11:38:24,835] :: INFO - Connection from 127.0.0.1:40617 on listener 'default'
+[2026-12-04 11:38:24,837] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,837] :: INFO - Listener 'default': Connection acquired; 33/∞ connections in use
+[2026-12-04 11:38:24,837] :: INFO - Connection from 127.0.0.1:41269 on listener 'default'
+[2026-12-04 11:38:24,837] :: INFO - Listener 'default': Connection acquired; 34/∞ connections in use
+[2026-12-04 11:38:24,837] :: INFO - Connection from 127.0.0.1:60293 on listener 'default'
+[2026-12-04 11:38:24,837] :: INFO - Listener 'default': Connection acquired; 35/∞ connections in use
+[2026-12-04 11:38:24,837] :: INFO - Connection from 127.0.0.1:55785 on listener 'default'
+[2026-12-04 11:38:24,837] :: INFO - Listener 'default': Connection acquired; 36/∞ connections in use
+[2026-12-04 11:38:24,837] :: INFO - Connection from 127.0.0.1:36157 on listener 'default'
+[2026-12-04 11:38:24,837] :: INFO - Listener 'default': Connection acquired; 37/∞ connections in use
+[2026-12-04 11:38:24,837] :: INFO - Connection from 127.0.0.1:47577 on listener 'default'
+[2026-12-04 11:38:24,840] :: INFO - Listener 'default': Connection acquired; 38/∞ connections in use
+[2026-12-04 11:38:24,840] :: INFO - Connection from 127.0.0.1:55685 on listener 'default'
+[2026-12-04 11:38:24,841] :: INFO - Listener 'default': Connection acquired; 39/∞ connections in use
+[2026-12-04 11:38:24,841] :: INFO - Connection from 127.0.0.1:60487 on listener 'default'
+[2026-12-04 11:38:24,841] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,841] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,843] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,843] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,843] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,843] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,843] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,844] :: INFO - Listener 'default': Connection acquired; 40/∞ connections in use
+[2026-12-04 11:38:24,844] :: INFO - Connection from 127.0.0.1:52597 on listener 'default'
+[2026-12-04 11:38:24,844] :: INFO - Listener 'default': Connection acquired; 41/∞ connections in use
+[2026-12-04 11:38:24,844] :: INFO - Connection from 127.0.0.1:35713 on listener 'default'
+[2026-12-04 11:38:24,845] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,845] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,853] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,853] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,853] :: INFO - Listener 'default': Connection acquired; 42/∞ connections in use
+[2026-12-04 11:38:24,853] :: INFO - Connection from 127.0.0.1:54317 on listener 'default'
+[2026-12-04 11:38:24,854] :: INFO - Listener 'default': Connection acquired; 43/∞ connections in use
+[2026-12-04 11:38:24,854] :: INFO - Connection from 127.0.0.1:48795 on listener 'default'
+[2026-12-04 11:38:24,855] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,855] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,862] :: INFO - Listener 'default': Connection acquired; 44/∞ connections in use
+[2026-12-04 11:38:24,862] :: INFO - Connection from 127.0.0.1:54869 on listener 'default'
+[2026-12-04 11:38:24,862] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,863] :: INFO - Listener 'default': Connection acquired; 45/∞ connections in use
+[2026-12-04 11:38:24,863] :: INFO - Connection from 127.0.0.1:44955 on listener 'default'
+[2026-12-04 11:38:24,864] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,866] :: INFO - Listener 'default': Connection acquired; 46/∞ connections in use
+[2026-12-04 11:38:24,866] :: INFO - Connection from 127.0.0.1:39555 on listener 'default'
+[2026-12-04 11:38:24,866] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,868] :: INFO - Listener 'default': Connection acquired; 47/∞ connections in use
+[2026-12-04 11:38:24,868] :: INFO - Connection from 127.0.0.1:40545 on listener 'default'
+[2026-12-04 11:38:24,868] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,870] :: INFO - Listener 'default': Connection acquired; 48/∞ connections in use
+[2026-12-04 11:38:24,870] :: INFO - Connection from 127.0.0.1:53031 on listener 'default'
+[2026-12-04 11:38:24,871] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,873] :: INFO - Listener 'default': Connection acquired; 49/∞ connections in use
+[2026-12-04 11:38:24,873] :: INFO - Connection from 127.0.0.1:53019 on listener 'default'
+[2026-12-04 11:38:24,873] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,874] :: INFO - Listener 'default': Connection acquired; 50/∞ connections in use
+[2026-12-04 11:38:24,874] :: INFO - Connection from 127.0.0.1:58963 on listener 'default'
+[2026-12-04 11:38:24,875] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,875] :: INFO - Listener 'default': Connection acquired; 51/∞ connections in use
+[2026-12-04 11:38:24,875] :: INFO - Connection from 127.0.0.1:42191 on listener 'default'
+[2026-12-04 11:38:24,876] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,876] :: INFO - Listener 'default': Connection acquired; 52/∞ connections in use
+[2026-12-04 11:38:24,876] :: INFO - Connection from 127.0.0.1:41605 on listener 'default'
+[2026-12-04 11:38:24,877] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,878] :: INFO - Listener 'default': Connection acquired; 53/∞ connections in use
+[2026-12-04 11:38:24,878] :: INFO - Connection from 127.0.0.1:59827 on listener 'default'
+[2026-12-04 11:38:24,879] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,880] :: INFO - Listener 'default': Connection acquired; 54/∞ connections in use
+[2026-12-04 11:38:24,880] :: INFO - Connection from 127.0.0.1:36897 on listener 'default'
+[2026-12-04 11:38:24,881] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,881] :: INFO - Listener 'default': Connection acquired; 55/∞ connections in use
+[2026-12-04 11:38:24,881] :: INFO - Connection from 127.0.0.1:39709 on listener 'default'
+[2026-12-04 11:38:24,882] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,883] :: INFO - Listener 'default': Connection acquired; 56/∞ connections in use
+[2026-12-04 11:38:24,883] :: INFO - Connection from 127.0.0.1:56123 on listener 'default'
+[2026-12-04 11:38:24,884] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,885] :: INFO - Listener 'default': Connection acquired; 57/∞ connections in use
+[2026-12-04 11:38:24,885] :: INFO - Connection from 127.0.0.1:59045 on listener 'default'
+[2026-12-04 11:38:24,886] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,887] :: INFO - Listener 'default': Connection acquired; 58/∞ connections in use
+[2026-12-04 11:38:24,887] :: INFO - Connection from 127.0.0.1:41331 on listener 'default'
+[2026-12-04 11:38:24,887] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,889] :: INFO - Listener 'default': Connection acquired; 59/∞ connections in use
+[2026-12-04 11:38:24,889] :: INFO - Connection from 127.0.0.1:58231 on listener 'default'
+[2026-12-04 11:38:24,890] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,890] :: INFO - Listener 'default': Connection acquired; 60/∞ connections in use
+[2026-12-04 11:38:24,891] :: INFO - Connection from 127.0.0.1:48857 on listener 'default'
+[2026-12-04 11:38:24,891] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,892] :: INFO - Listener 'default': Connection acquired; 61/∞ connections in use
+[2026-12-04 11:38:24,892] :: INFO - Connection from 127.0.0.1:48477 on listener 'default'
+[2026-12-04 11:38:24,893] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,893] :: INFO - Listener 'default': Connection acquired; 62/∞ connections in use
+[2026-12-04 11:38:24,893] :: INFO - Connection from 127.0.0.1:37341 on listener 'default'
+[2026-12-04 11:38:24,894] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,895] :: INFO - Listener 'default': Connection acquired; 63/∞ connections in use
+[2026-12-04 11:38:24,895] :: INFO - Connection from 127.0.0.1:40203 on listener 'default'
+[2026-12-04 11:38:24,896] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,898] :: INFO - Listener 'default': Connection acquired; 64/∞ connections in use
+[2026-12-04 11:38:24,898] :: INFO - Connection from 127.0.0.1:34425 on listener 'default'
+[2026-12-04 11:38:24,899] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,900] :: INFO - Listener 'default': Connection acquired; 65/∞ connections in use
+[2026-12-04 11:38:24,900] :: INFO - Connection from 127.0.0.1:43559 on listener 'default'
+[2026-12-04 11:38:24,902] :: INFO - Listener 'default': Connection acquired; 66/∞ connections in use
+[2026-12-04 11:38:24,902] :: INFO - Connection from 127.0.0.1:39781 on listener 'default'
+[2026-12-04 11:38:24,902] :: INFO - Listener 'default': Connection acquired; 67/∞ connections in use
+[2026-12-04 11:38:24,902] :: INFO - Connection from 127.0.0.1:37423 on listener 'default'
+[2026-12-04 11:38:24,902] :: INFO - Listener 'default': Connection acquired; 68/∞ connections in use
+[2026-12-04 11:38:24,902] :: INFO - Connection from 127.0.0.1:43685 on listener 'default'
+[2026-12-04 11:38:24,902] :: INFO - Listener 'default': Connection acquired; 69/∞ connections in use
+[2026-12-04 11:38:24,902] :: INFO - Connection from 127.0.0.1:43265 on listener 'default'
+[2026-12-04 11:38:24,902] :: INFO - Listener 'default': Connection acquired; 70/∞ connections in use
+[2026-12-04 11:38:24,903] :: INFO - Connection from 127.0.0.1:33705 on listener 'default'
+[2026-12-04 11:38:24,903] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,904] :: INFO - Listener 'default': Connection acquired; 71/∞ connections in use
+[2026-12-04 11:38:24,904] :: INFO - Connection from 127.0.0.1:43159 on listener 'default'
+[2026-12-04 11:38:24,906] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,906] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,906] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,906] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,906] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,908] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,908] :: INFO - Listener 'default': Connection acquired; 72/∞ connections in use
+[2026-12-04 11:38:24,908] :: INFO - Connection from 127.0.0.1:47725 on listener 'default'
+[2026-12-04 11:38:24,910] :: INFO - Listener 'default': Connection acquired; 73/∞ connections in use
+[2026-12-04 11:38:24,910] :: INFO - Connection from 127.0.0.1:53733 on listener 'default'
+[2026-12-04 11:38:24,912] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,912] :: INFO - Listener 'default': Connection acquired; 74/∞ connections in use
+[2026-12-04 11:38:24,912] :: INFO - Connection from 127.0.0.1:60477 on listener 'default'
+[2026-12-04 11:38:24,912] :: INFO - Listener 'default': Connection acquired; 75/∞ connections in use
+[2026-12-04 11:38:24,912] :: INFO - Connection from 127.0.0.1:52895 on listener 'default'
+[2026-12-04 11:38:24,912] :: INFO - Listener 'default': Connection acquired; 76/∞ connections in use
+[2026-12-04 11:38:24,912] :: INFO - Connection from 127.0.0.1:53513 on listener 'default'
+[2026-12-04 11:38:24,912] :: INFO - Listener 'default': Connection acquired; 77/∞ connections in use
+[2026-12-04 11:38:24,912] :: INFO - Connection from 127.0.0.1:57197 on listener 'default'
+[2026-12-04 11:38:24,915] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,917] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,917] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,917] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,917] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,917] :: INFO - Listener 'default': Connection acquired; 78/∞ connections in use
+[2026-12-04 11:38:24,917] :: INFO - Connection from 127.0.0.1:46759 on listener 'default'
+[2026-12-04 11:38:24,921] :: INFO - Listener 'default': Connection acquired; 79/∞ connections in use
+[2026-12-04 11:38:24,921] :: INFO - Connection from 127.0.0.1:36859 on listener 'default'
+[2026-12-04 11:38:24,921] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,923] :: INFO - Listener 'default': Connection acquired; 80/∞ connections in use
+[2026-12-04 11:38:24,923] :: INFO - Connection from 127.0.0.1:33315 on listener 'default'
+[2026-12-04 11:38:24,924] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,925] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,925] :: INFO - Listener 'default': Connection acquired; 81/∞ connections in use
+[2026-12-04 11:38:24,926] :: INFO - Connection from 127.0.0.1:39609 on listener 'default'
+[2026-12-04 11:38:24,927] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,928] :: INFO - Listener 'default': Connection acquired; 82/∞ connections in use
+[2026-12-04 11:38:24,929] :: INFO - Connection from 127.0.0.1:42999 on listener 'default'
+[2026-12-04 11:38:24,930] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,932] :: INFO - Listener 'default': Connection acquired; 83/∞ connections in use
+[2026-12-04 11:38:24,932] :: INFO - Connection from 127.0.0.1:35299 on listener 'default'
+[2026-12-04 11:38:24,933] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,935] :: INFO - Listener 'default': Connection acquired; 84/∞ connections in use
+[2026-12-04 11:38:24,935] :: INFO - Connection from 127.0.0.1:56617 on listener 'default'
+[2026-12-04 11:38:24,936] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,936] :: INFO - Listener 'default': Connection acquired; 85/∞ connections in use
+[2026-12-04 11:38:24,936] :: INFO - Connection from 127.0.0.1:33261 on listener 'default'
+[2026-12-04 11:38:24,936] :: INFO - Listener 'default': Connection acquired; 86/∞ connections in use
+[2026-12-04 11:38:24,936] :: INFO - Connection from 127.0.0.1:51999 on listener 'default'
+[2026-12-04 11:38:24,938] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,938] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,950] :: INFO - Listener 'default': Connection acquired; 87/∞ connections in use
+[2026-12-04 11:38:24,950] :: INFO - Connection from 127.0.0.1:42153 on listener 'default'
+[2026-12-04 11:38:24,951] :: INFO - Listener 'default': Connection acquired; 88/∞ connections in use
+[2026-12-04 11:38:24,951] :: INFO - Connection from 127.0.0.1:60747 on listener 'default'
+[2026-12-04 11:38:24,951] :: INFO - Listener 'default': Connection acquired; 89/∞ connections in use
+[2026-12-04 11:38:24,951] :: INFO - Connection from 127.0.0.1:46247 on listener 'default'
+[2026-12-04 11:38:24,951] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,953] :: INFO - Listener 'default': Connection acquired; 90/∞ connections in use
+[2026-12-04 11:38:24,953] :: INFO - Connection from 127.0.0.1:48381 on listener 'default'
+[2026-12-04 11:38:24,953] :: INFO - Listener 'default': Connection acquired; 91/∞ connections in use
+[2026-12-04 11:38:24,953] :: INFO - Connection from 127.0.0.1:36439 on listener 'default'
+[2026-12-04 11:38:24,953] :: INFO - Listener 'default': Connection acquired; 92/∞ connections in use
+[2026-12-04 11:38:24,953] :: INFO - Connection from 127.0.0.1:39815 on listener 'default'
+[2026-12-04 11:38:24,953] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,954] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,956] :: INFO - Listener 'default': Connection acquired; 93/∞ connections in use
+[2026-12-04 11:38:24,956] :: INFO - Connection from 127.0.0.1:39307 on listener 'default'
+[2026-12-04 11:38:24,958] :: INFO - Listener 'default': Connection acquired; 94/∞ connections in use
+[2026-12-04 11:38:24,958] :: INFO - Connection from 127.0.0.1:44183 on listener 'default'
+[2026-12-04 11:38:24,958] :: INFO - Listener 'default': Connection acquired; 95/∞ connections in use
+[2026-12-04 11:38:24,958] :: INFO - Connection from 127.0.0.1:52253 on listener 'default'
+[2026-12-04 11:38:24,958] :: INFO - Listener 'default': Connection acquired; 96/∞ connections in use
+[2026-12-04 11:38:24,958] :: INFO - Connection from 127.0.0.1:44563 on listener 'default'
+[2026-12-04 11:38:24,958] :: INFO - Listener 'default': Connection acquired; 97/∞ connections in use
+[2026-12-04 11:38:24,958] :: INFO - Connection from 127.0.0.1:53553 on listener 'default'
+[2026-12-04 11:38:24,958] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,959] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,959] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,961] :: INFO - Listener 'default': Connection acquired; 98/∞ connections in use
+[2026-12-04 11:38:24,961] :: INFO - Connection from 127.0.0.1:53433 on listener 'default'
+[2026-12-04 11:38:24,961] :: INFO - Listener 'default': Connection acquired; 99/∞ connections in use
+[2026-12-04 11:38:24,962] :: INFO - Connection from 127.0.0.1:52913 on listener 'default'
+[2026-12-04 11:38:24,962] :: INFO - Listener 'default': Connection acquired; 100/∞ connections in use
+[2026-12-04 11:38:24,962] :: INFO - Connection from 127.0.0.1:49723 on listener 'default'
+[2026-12-04 11:38:24,962] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,965] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,965] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,965] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,966] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,967] :: INFO - Listener 'default': Connection acquired; 101/∞ connections in use
+[2026-12-04 11:38:24,967] :: INFO - Connection from 127.0.0.1:48367 on listener 'default'
+[2026-12-04 11:38:24,968] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,968] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,968] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,970] :: INFO - Listener 'default': Connection acquired; 102/∞ connections in use
+[2026-12-04 11:38:24,970] :: INFO - Connection from 127.0.0.1:48787 on listener 'default'
+[2026-12-04 11:38:24,971] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,972] :: INFO - Listener 'default': Connection acquired; 103/∞ connections in use
+[2026-12-04 11:38:24,972] :: INFO - Connection from 127.0.0.1:33967 on listener 'default'
+[2026-12-04 11:38:24,973] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,974] :: INFO - Listener 'default': Connection acquired; 104/∞ connections in use
+[2026-12-04 11:38:24,974] :: INFO - Connection from 127.0.0.1:41153 on listener 'default'
+[2026-12-04 11:38:24,975] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,976] :: INFO - Listener 'default': Connection acquired; 105/∞ connections in use
+[2026-12-04 11:38:24,976] :: INFO - Connection from 127.0.0.1:34149 on listener 'default'
+[2026-12-04 11:38:24,977] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,979] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,979] :: INFO - Listener 'default': Connection acquired; 106/∞ connections in use
+[2026-12-04 11:38:24,979] :: INFO - Connection from 127.0.0.1:36611 on listener 'default'
+[2026-12-04 11:38:24,981] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,982] :: INFO - Listener 'default': Connection acquired; 107/∞ connections in use
+[2026-12-04 11:38:24,982] :: INFO - Connection from 127.0.0.1:34035 on listener 'default'
+[2026-12-04 11:38:24,992] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,992] :: INFO - Listener 'default': Connection acquired; 108/∞ connections in use
+[2026-12-04 11:38:24,992] :: INFO - Connection from 127.0.0.1:34169 on listener 'default'
+[2026-12-04 11:38:24,992] :: INFO - Listener 'default': Connection acquired; 109/∞ connections in use
+[2026-12-04 11:38:24,992] :: INFO - Connection from 127.0.0.1:48141 on listener 'default'
+[2026-12-04 11:38:24,995] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,995] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,996] :: INFO - Listener 'default': Connection acquired; 110/∞ connections in use
+[2026-12-04 11:38:24,996] :: INFO - Connection from 127.0.0.1:52275 on listener 'default'
+[2026-12-04 11:38:24,998] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:24,999] :: INFO - Listener 'default': Connection acquired; 111/∞ connections in use
+[2026-12-04 11:38:24,999] :: INFO - Connection from 127.0.0.1:50627 on listener 'default'
+[2026-12-04 11:38:25,000] :: INFO - Listener 'default': Connection acquired; 112/∞ connections in use
+[2026-12-04 11:38:25,000] :: INFO - Connection from 127.0.0.1:50367 on listener 'default'
+[2026-12-04 11:38:25,001] :: INFO - Listener 'default': Connection acquired; 113/∞ connections in use
+[2026-12-04 11:38:25,001] :: INFO - Connection from 127.0.0.1:40521 on listener 'default'
+[2026-12-04 11:38:25,001] :: INFO - Listener 'default': Connection acquired; 114/∞ connections in use
+[2026-12-04 11:38:25,001] :: INFO - Connection from 127.0.0.1:51813 on listener 'default'
+[2026-12-04 11:38:25,001] :: INFO - Listener 'default': Connection acquired; 115/∞ connections in use
+[2026-12-04 11:38:25,001] :: INFO - Connection from 127.0.0.1:60877 on listener 'default'
+[2026-12-04 11:38:25,003] :: INFO - Listener 'default': Connection acquired; 116/∞ connections in use
+[2026-12-04 11:38:25,003] :: INFO - Connection from 127.0.0.1:47123 on listener 'default'
+[2026-12-04 11:38:25,003] :: INFO - Listener 'default': Connection acquired; 117/∞ connections in use
+[2026-12-04 11:38:25,003] :: INFO - Connection from 127.0.0.1:60757 on listener 'default'
+[2026-12-04 11:38:25,003] :: INFO - Listener 'default': Connection acquired; 118/∞ connections in use
+[2026-12-04 11:38:25,003] :: INFO - Connection from 127.0.0.1:55119 on listener 'default'
+[2026-12-04 11:38:25,003] :: INFO - Listener 'default': Connection acquired; 119/∞ connections in use
+[2026-12-04 11:38:25,003] :: INFO - Connection from 127.0.0.1:42497 on listener 'default'
+[2026-12-04 11:38:25,003] :: INFO - Listener 'default': Connection acquired; 120/∞ connections in use
+[2026-12-04 11:38:25,003] :: INFO - Connection from 127.0.0.1:56757 on listener 'default'
+[2026-12-04 11:38:25,004] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,004] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,007] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,007] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,007] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,008] :: INFO - Listener 'default': Connection acquired; 121/∞ connections in use
+[2026-12-04 11:38:25,008] :: INFO - Connection from 127.0.0.1:50033 on listener 'default'
+[2026-12-04 11:38:25,010] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,010] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,010] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,010] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,011] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,011] :: INFO - Listener 'default': Connection acquired; 122/∞ connections in use
+[2026-12-04 11:38:25,011] :: INFO - Connection from 127.0.0.1:49341 on listener 'default'
+[2026-12-04 11:38:25,013] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,016] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,017] :: INFO - Listener 'default': Connection acquired; 123/∞ connections in use
+[2026-12-04 11:38:25,017] :: INFO - Connection from 127.0.0.1:33549 on listener 'default'
+[2026-12-04 11:38:25,018] :: INFO - Listener 'default': Connection acquired; 124/∞ connections in use
+[2026-12-04 11:38:25,018] :: INFO - Connection from 127.0.0.1:37793 on listener 'default'
+[2026-12-04 11:38:25,019] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,020] :: INFO - Listener 'default': Connection acquired; 125/∞ connections in use
+[2026-12-04 11:38:25,020] :: INFO - Connection from 127.0.0.1:38991 on listener 'default'
+[2026-12-04 11:38:25,020] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,021] :: INFO - Listener 'default': Connection acquired; 126/∞ connections in use
+[2026-12-04 11:38:25,022] :: INFO - Connection from 127.0.0.1:46907 on listener 'default'
+[2026-12-04 11:38:25,023] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,024] :: INFO - Listener 'default': Connection acquired; 127/∞ connections in use
+[2026-12-04 11:38:25,024] :: INFO - Connection from 127.0.0.1:50979 on listener 'default'
+[2026-12-04 11:38:25,024] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,025] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,026] :: INFO - Listener 'default': Connection acquired; 128/∞ connections in use
+[2026-12-04 11:38:25,026] :: INFO - Connection from 127.0.0.1:59673 on listener 'default'
+[2026-12-04 11:38:25,027] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,030] :: INFO - Listener 'default': Connection acquired; 129/∞ connections in use
+[2026-12-04 11:38:25,030] :: INFO - Connection from 127.0.0.1:36285 on listener 'default'
+[2026-12-04 11:38:25,032] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,034] :: INFO - Listener 'default': Connection acquired; 130/∞ connections in use
+[2026-12-04 11:38:25,034] :: INFO - Connection from 127.0.0.1:39685 on listener 'default'
+[2026-12-04 11:38:25,035] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,037] :: INFO - Listener 'default': Connection acquired; 131/∞ connections in use
+[2026-12-04 11:38:25,037] :: INFO - Connection from 127.0.0.1:58823 on listener 'default'
+[2026-12-04 11:38:25,038] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,040] :: INFO - Listener 'default': Connection acquired; 132/∞ connections in use
+[2026-12-04 11:38:25,040] :: INFO - Connection from 127.0.0.1:52231 on listener 'default'
+[2026-12-04 11:38:25,041] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,041] :: INFO - Listener 'default': Connection acquired; 133/∞ connections in use
+[2026-12-04 11:38:25,041] :: INFO - Connection from 127.0.0.1:52377 on listener 'default'
+[2026-12-04 11:38:25,043] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,044] :: INFO - Listener 'default': Connection acquired; 134/∞ connections in use
+[2026-12-04 11:38:25,044] :: INFO - Connection from 127.0.0.1:41585 on listener 'default'
+[2026-12-04 11:38:25,045] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,046] :: INFO - Listener 'default': Connection acquired; 135/∞ connections in use
+[2026-12-04 11:38:25,046] :: INFO - Connection from 127.0.0.1:40579 on listener 'default'
+[2026-12-04 11:38:25,047] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,050] :: INFO - Listener 'default': Connection acquired; 136/∞ connections in use
+[2026-12-04 11:38:25,050] :: INFO - Connection from 127.0.0.1:46641 on listener 'default'
+[2026-12-04 11:38:25,051] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,053] :: INFO - Listener 'default': Connection acquired; 137/∞ connections in use
+[2026-12-04 11:38:25,053] :: INFO - Connection from 127.0.0.1:51637 on listener 'default'
+[2026-12-04 11:38:25,054] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,055] :: INFO - Listener 'default': Connection acquired; 138/∞ connections in use
+[2026-12-04 11:38:25,055] :: INFO - Connection from 127.0.0.1:55421 on listener 'default'
+[2026-12-04 11:38:25,056] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,058] :: INFO - Listener 'default': Connection acquired; 139/∞ connections in use
+[2026-12-04 11:38:25,058] :: INFO - Connection from 127.0.0.1:60005 on listener 'default'
+[2026-12-04 11:38:25,060] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,060] :: INFO - Listener 'default': Connection acquired; 140/∞ connections in use
+[2026-12-04 11:38:25,060] :: INFO - Connection from 127.0.0.1:48503 on listener 'default'
+[2026-12-04 11:38:25,060] :: INFO - Listener 'default': Connection acquired; 141/∞ connections in use
+[2026-12-04 11:38:25,060] :: INFO - Connection from 127.0.0.1:33231 on listener 'default'
+[2026-12-04 11:38:25,061] :: INFO - Listener 'default': Connection acquired; 142/∞ connections in use
+[2026-12-04 11:38:25,061] :: INFO - Connection from 127.0.0.1:38567 on listener 'default'
+[2026-12-04 11:38:25,061] :: INFO - Listener 'default': Connection acquired; 143/∞ connections in use
+[2026-12-04 11:38:25,061] :: INFO - Connection from 127.0.0.1:49227 on listener 'default'
+[2026-12-04 11:38:25,063] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,063] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,063] :: INFO - Listener 'default': Connection acquired; 144/∞ connections in use
+[2026-12-04 11:38:25,063] :: INFO - Connection from 127.0.0.1:38761 on listener 'default'
+[2026-12-04 11:38:25,063] :: INFO - Listener 'default': Connection acquired; 145/∞ connections in use
+[2026-12-04 11:38:25,063] :: INFO - Connection from 127.0.0.1:33605 on listener 'default'
+[2026-12-04 11:38:25,066] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,066] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,067] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,067] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,068] :: INFO - Listener 'default': Connection acquired; 146/∞ connections in use
+[2026-12-04 11:38:25,068] :: INFO - Connection from 127.0.0.1:42679 on listener 'default'
+[2026-12-04 11:38:25,070] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,071] :: INFO - Listener 'default': Connection acquired; 147/∞ connections in use
+[2026-12-04 11:38:25,071] :: INFO - Connection from 127.0.0.1:49299 on listener 'default'
+[2026-12-04 11:38:25,072] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,074] :: INFO - Listener 'default': Connection acquired; 148/∞ connections in use
+[2026-12-04 11:38:25,074] :: INFO - Connection from 127.0.0.1:33977 on listener 'default'
+[2026-12-04 11:38:25,075] :: INFO - Listener 'default': Connection acquired; 149/∞ connections in use
+[2026-12-04 11:38:25,075] :: INFO - Connection from 127.0.0.1:52335 on listener 'default'
+[2026-12-04 11:38:25,075] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,077] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,078] :: INFO - Listener 'default': Connection acquired; 150/∞ connections in use
+[2026-12-04 11:38:25,079] :: INFO - Connection from 127.0.0.1:51505 on listener 'default'
+[2026-12-04 11:38:25,080] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,080] :: INFO - Listener 'default': Connection acquired; 151/∞ connections in use
+[2026-12-04 11:38:25,080] :: INFO - Connection from 127.0.0.1:46525 on listener 'default'
+[2026-12-04 11:38:25,082] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,082] :: INFO - Listener 'default': Connection acquired; 152/∞ connections in use
+[2026-12-04 11:38:25,082] :: INFO - Connection from 127.0.0.1:49309 on listener 'default'
+[2026-12-04 11:38:25,082] :: INFO - Listener 'default': Connection acquired; 153/∞ connections in use
+[2026-12-04 11:38:25,082] :: INFO - Connection from 127.0.0.1:34171 on listener 'default'
+[2026-12-04 11:38:25,083] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,083] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,122] :: INFO - Listener 'default': Connection acquired; 154/∞ connections in use
+[2026-12-04 11:38:25,122] :: INFO - Connection from 127.0.0.1:38839 on listener 'default'
+[2026-12-04 11:38:25,123] :: INFO - Listener 'default': Connection acquired; 155/∞ connections in use
+[2026-12-04 11:38:25,123] :: INFO - Connection from 127.0.0.1:41191 on listener 'default'
+[2026-12-04 11:38:25,123] :: INFO - Listener 'default': Connection acquired; 156/∞ connections in use
+[2026-12-04 11:38:25,123] :: INFO - Connection from 127.0.0.1:59551 on listener 'default'
+[2026-12-04 11:38:25,125] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,125] :: INFO - Listener 'default': Connection acquired; 157/∞ connections in use
+[2026-12-04 11:38:25,125] :: INFO - Connection from 127.0.0.1:42817 on listener 'default'
+[2026-12-04 11:38:25,125] :: INFO - Listener 'default': Connection acquired; 158/∞ connections in use
+[2026-12-04 11:38:25,125] :: INFO - Connection from 127.0.0.1:38267 on listener 'default'
+[2026-12-04 11:38:25,125] :: INFO - Listener 'default': Connection acquired; 159/∞ connections in use
+[2026-12-04 11:38:25,125] :: INFO - Connection from 127.0.0.1:34831 on listener 'default'
+[2026-12-04 11:38:25,127] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,127] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,129] :: INFO - Listener 'default': Connection acquired; 160/∞ connections in use
+[2026-12-04 11:38:25,129] :: INFO - Connection from 127.0.0.1:60393 on listener 'default'
+[2026-12-04 11:38:25,129] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,129] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,129] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,130] :: INFO - Listener 'default': Connection acquired; 161/∞ connections in use
+[2026-12-04 11:38:25,130] :: INFO - Connection from 127.0.0.1:49507 on listener 'default'
+[2026-12-04 11:38:25,132] :: INFO - Listener 'default': Connection acquired; 162/∞ connections in use
+[2026-12-04 11:38:25,132] :: INFO - Connection from 127.0.0.1:38865 on listener 'default'
+[2026-12-04 11:38:25,132] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,133] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,134] :: INFO - Listener 'default': Connection acquired; 163/∞ connections in use
+[2026-12-04 11:38:25,134] :: INFO - Connection from 127.0.0.1:53487 on listener 'default'
+[2026-12-04 11:38:25,134] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,135] :: INFO - Listener 'default': Connection acquired; 164/∞ connections in use
+[2026-12-04 11:38:25,135] :: INFO - Connection from 127.0.0.1:54065 on listener 'default'
+[2026-12-04 11:38:25,135] :: INFO - Listener 'default': Connection acquired; 165/∞ connections in use
+[2026-12-04 11:38:25,135] :: INFO - Connection from 127.0.0.1:49155 on listener 'default'
+[2026-12-04 11:38:25,136] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,136] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,136] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,137] :: INFO - Listener 'default': Connection acquired; 166/∞ connections in use
+[2026-12-04 11:38:25,137] :: INFO - Connection from 127.0.0.1:36527 on listener 'default'
+[2026-12-04 11:38:25,138] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,139] :: INFO - Listener 'default': Connection acquired; 167/∞ connections in use
+[2026-12-04 11:38:25,139] :: INFO - Connection from 127.0.0.1:40835 on listener 'default'
+[2026-12-04 11:38:25,140] :: INFO - Listener 'default': Connection acquired; 168/∞ connections in use
+[2026-12-04 11:38:25,140] :: INFO - Connection from 127.0.0.1:58845 on listener 'default'
+[2026-12-04 11:38:25,140] :: INFO - Listener 'default': Connection acquired; 169/∞ connections in use
+[2026-12-04 11:38:25,140] :: INFO - Connection from 127.0.0.1:48889 on listener 'default'
+[2026-12-04 11:38:25,140] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,141] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,141] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,142] :: INFO - Listener 'default': Connection acquired; 170/∞ connections in use
+[2026-12-04 11:38:25,142] :: INFO - Connection from 127.0.0.1:46211 on listener 'default'
+[2026-12-04 11:38:25,143] :: INFO - Listener 'default': Connection acquired; 171/∞ connections in use
+[2026-12-04 11:38:25,143] :: INFO - Connection from 127.0.0.1:37525 on listener 'default'
+[2026-12-04 11:38:25,143] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,144] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,153] :: INFO - Listener 'default': Connection acquired; 172/∞ connections in use
+[2026-12-04 11:38:25,153] :: INFO - Connection from 127.0.0.1:36889 on listener 'default'
+[2026-12-04 11:38:25,154] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,154] :: INFO - Listener 'default': Connection acquired; 173/∞ connections in use
+[2026-12-04 11:38:25,154] :: INFO - Connection from 127.0.0.1:38539 on listener 'default'
+[2026-12-04 11:38:25,154] :: INFO - Listener 'default': Connection acquired; 174/∞ connections in use
+[2026-12-04 11:38:25,154] :: INFO - Connection from 127.0.0.1:34779 on listener 'default'
+[2026-12-04 11:38:25,163] :: INFO - Listener 'default': Connection acquired; 175/∞ connections in use
+[2026-12-04 11:38:25,163] :: INFO - Connection from 127.0.0.1:39065 on listener 'default'
+[2026-12-04 11:38:25,163] :: INFO - Listener 'default': Connection acquired; 176/∞ connections in use
+[2026-12-04 11:38:25,163] :: INFO - Connection from 127.0.0.1:43655 on listener 'default'
+[2026-12-04 11:38:25,163] :: INFO - Listener 'default': Connection acquired; 177/∞ connections in use
+[2026-12-04 11:38:25,163] :: INFO - Connection from 127.0.0.1:60049 on listener 'default'
+[2026-12-04 11:38:25,163] :: INFO - Listener 'default': Connection acquired; 178/∞ connections in use
+[2026-12-04 11:38:25,163] :: INFO - Connection from 127.0.0.1:47651 on listener 'default'
+[2026-12-04 11:38:25,163] :: INFO - Listener 'default': Connection acquired; 179/∞ connections in use
+[2026-12-04 11:38:25,163] :: INFO - Connection from 127.0.0.1:38841 on listener 'default'
+[2026-12-04 11:38:25,163] :: INFO - Listener 'default': Connection acquired; 180/∞ connections in use
+[2026-12-04 11:38:25,163] :: INFO - Connection from 127.0.0.1:49745 on listener 'default'
+[2026-12-04 11:38:25,163] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,163] :: INFO - Listener 'default': Connection acquired; 181/∞ connections in use
+[2026-12-04 11:38:25,164] :: INFO - Connection from 127.0.0.1:38825 on listener 'default'
+[2026-12-04 11:38:25,166] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,168] :: INFO - Listener 'default': Connection acquired; 182/∞ connections in use
+[2026-12-04 11:38:25,168] :: INFO - Connection from 127.0.0.1:50799 on listener 'default'
+[2026-12-04 11:38:25,168] :: INFO - Listener 'default': Connection acquired; 183/∞ connections in use
+[2026-12-04 11:38:25,168] :: INFO - Connection from 127.0.0.1:40287 on listener 'default'
+[2026-12-04 11:38:25,168] :: INFO - Listener 'default': Connection acquired; 184/∞ connections in use
+[2026-12-04 11:38:25,168] :: INFO - Connection from 127.0.0.1:46925 on listener 'default'
+[2026-12-04 11:38:25,168] :: INFO - Listener 'default': Connection acquired; 185/∞ connections in use
+[2026-12-04 11:38:25,168] :: INFO - Connection from 127.0.0.1:40119 on listener 'default'
+[2026-12-04 11:38:25,168] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,168] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,168] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,168] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,168] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,169] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,172] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,173] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,173] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,173] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,173] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,173] :: INFO - Listener 'default': Connection acquired; 186/∞ connections in use
+[2026-12-04 11:38:25,173] :: INFO - Connection from 127.0.0.1:57569 on listener 'default'
+[2026-12-04 11:38:25,175] :: INFO - Listener 'default': Connection acquired; 187/∞ connections in use
+[2026-12-04 11:38:25,175] :: INFO - Connection from 127.0.0.1:57797 on listener 'default'
+[2026-12-04 11:38:25,175] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,176] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,177] :: INFO - Listener 'default': Connection acquired; 188/∞ connections in use
+[2026-12-04 11:38:25,177] :: INFO - Connection from 127.0.0.1:53563 on listener 'default'
+[2026-12-04 11:38:25,178] :: INFO - Listener 'default': Connection acquired; 189/∞ connections in use
+[2026-12-04 11:38:25,178] :: INFO - Connection from 127.0.0.1:52391 on listener 'default'
+[2026-12-04 11:38:25,178] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,179] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,179] :: INFO - Listener 'default': Connection acquired; 190/∞ connections in use
+[2026-12-04 11:38:25,179] :: INFO - Connection from 127.0.0.1:55737 on listener 'default'
+[2026-12-04 11:38:25,180] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,180] :: INFO - Listener 'default': Connection acquired; 191/∞ connections in use
+[2026-12-04 11:38:25,180] :: INFO - Connection from 127.0.0.1:36461 on listener 'default'
+[2026-12-04 11:38:25,181] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,181] :: INFO - Listener 'default': Connection acquired; 192/∞ connections in use
+[2026-12-04 11:38:25,181] :: INFO - Connection from 127.0.0.1:35983 on listener 'default'
+[2026-12-04 11:38:25,181] :: INFO - Listener 'default': Connection acquired; 193/∞ connections in use
+[2026-12-04 11:38:25,181] :: INFO - Connection from 127.0.0.1:40589 on listener 'default'
+[2026-12-04 11:38:25,182] :: INFO - Listener 'default': Connection acquired; 194/∞ connections in use
+[2026-12-04 11:38:25,182] :: INFO - Connection from 127.0.0.1:40079 on listener 'default'
+[2026-12-04 11:38:25,182] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,182] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,183] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,184] :: INFO - Listener 'default': Connection acquired; 195/∞ connections in use
+[2026-12-04 11:38:25,184] :: INFO - Connection from 127.0.0.1:37189 on listener 'default'
+[2026-12-04 11:38:25,184] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,184] :: INFO - Listener 'default': Connection acquired; 196/∞ connections in use
+[2026-12-04 11:38:25,184] :: INFO - Connection from 127.0.0.1:57833 on listener 'default'
+[2026-12-04 11:38:25,185] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,185] :: INFO - Listener 'default': Connection acquired; 197/∞ connections in use
+[2026-12-04 11:38:25,185] :: INFO - Connection from 127.0.0.1:49245 on listener 'default'
+[2026-12-04 11:38:25,186] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,186] :: INFO - Listener 'default': Connection acquired; 198/∞ connections in use
+[2026-12-04 11:38:25,187] :: INFO - Connection from 127.0.0.1:37649 on listener 'default'
+[2026-12-04 11:38:25,187] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,187] :: INFO - Listener 'default': Connection acquired; 199/∞ connections in use
+[2026-12-04 11:38:25,187] :: INFO - Connection from 127.0.0.1:58697 on listener 'default'
+[2026-12-04 11:38:25,188] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,188] :: INFO - Listener 'default': Connection acquired; 200/∞ connections in use
+[2026-12-04 11:38:25,188] :: INFO - Connection from 127.0.0.1:41723 on listener 'default'
+[2026-12-04 11:38:25,189] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,189] :: INFO - Listener 'default': Connection acquired; 201/∞ connections in use
+[2026-12-04 11:38:25,189] :: INFO - Connection from 127.0.0.1:46779 on listener 'default'
+[2026-12-04 11:38:25,190] :: INFO - Listener 'default': Connection acquired; 202/∞ connections in use
+[2026-12-04 11:38:25,190] :: INFO - Connection from 127.0.0.1:48175 on listener 'default'
+[2026-12-04 11:38:25,190] :: INFO - Listener 'default': Connection acquired; 203/∞ connections in use
+[2026-12-04 11:38:25,190] :: INFO - Connection from 127.0.0.1:55657 on listener 'default'
+[2026-12-04 11:38:25,190] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,191] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,191] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:38:25,192] :: INFO - Listener 'default': Connection acquired; 204/∞ connections in use
+[2026-12-04 11:38:25,192] :: INFO - Connection from 127.0.0.1:45983 on listener 'default'
+[2026-12-04 11:38:25,192] :: INFO - ### 'on_broker_client_connected' EVENT FIRED ###
+[2026-12-04 11:40:17,827] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:17,828] :: INFO - Listener 'default': Connection released; 203/∞ connections in use
+[2026-12-04 11:40:17,900] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:17,900] :: INFO - Listener 'default': Connection released; 202/∞ connections in use
+[2026-12-04 11:40:18,847] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:18,847] :: INFO - Listener 'default': Connection released; 201/∞ connections in use
+[2026-12-04 11:40:19,427] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:19,427] :: INFO - Listener 'default': Connection released; 200/∞ connections in use
+[2026-12-04 11:40:19,591] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:19,592] :: INFO - Listener 'default': Connection released; 199/∞ connections in use
+[2026-12-04 11:40:19,832] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:19,832] :: INFO - Listener 'default': Connection released; 198/∞ connections in use
+[2026-12-04 11:40:20,830] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:20,830] :: INFO - Listener 'default': Connection released; 197/∞ connections in use
+[2026-12-04 11:40:20,831] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:20,831] :: INFO - Listener 'default': Connection released; 196/∞ connections in use
+[2026-12-04 11:40:20,840] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:20,840] :: INFO - Listener 'default': Connection released; 195/∞ connections in use
+[2026-12-04 11:40:20,961] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:20,961] :: INFO - Listener 'default': Connection released; 194/∞ connections in use
+[2026-12-04 11:40:21,001] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:21,001] :: INFO - Listener 'default': Connection released; 193/∞ connections in use
+[2026-12-04 11:40:21,842] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:21,842] :: INFO - Listener 'default': Connection released; 192/∞ connections in use
+[2026-12-04 11:40:22,441] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:22,441] :: INFO - Listener 'default': Connection released; 191/∞ connections in use
+[2026-12-04 11:40:22,494] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:22,494] :: INFO - Listener 'default': Connection released; 190/∞ connections in use
+[2026-12-04 11:40:22,847] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:22,848] :: INFO - Listener 'default': Connection released; 189/∞ connections in use
+[2026-12-04 11:40:23,841] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:23,841] :: INFO - Listener 'default': Connection released; 188/∞ connections in use
+[2026-12-04 11:40:23,847] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:23,847] :: INFO - Listener 'default': Connection released; 187/∞ connections in use
+[2026-12-04 11:40:23,848] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:23,848] :: INFO - Listener 'default': Connection released; 186/∞ connections in use
+[2026-12-04 11:40:23,879] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:23,879] :: INFO - Listener 'default': Connection released; 185/∞ connections in use
+[2026-12-04 11:40:24,057] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:24,057] :: INFO - Listener 'default': Connection released; 184/∞ connections in use
+[2026-12-04 11:40:24,888] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:24,889] :: INFO - Listener 'default': Connection released; 183/∞ connections in use
+[2026-12-04 11:40:25,528] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:25,528] :: INFO - Listener 'default': Connection released; 182/∞ connections in use
+[2026-12-04 11:40:26,525] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:26,525] :: INFO - Listener 'default': Connection released; 181/∞ connections in use
+[2026-12-04 11:40:26,871] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:26,871] :: INFO - Listener 'default': Connection released; 180/∞ connections in use
+[2026-12-04 11:40:26,884] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:26,884] :: INFO - Listener 'default': Connection released; 179/∞ connections in use
+[2026-12-04 11:40:27,216] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:27,216] :: INFO - Listener 'default': Connection released; 178/∞ connections in use
+[2026-12-04 11:40:27,888] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:27,888] :: INFO - Listener 'default': Connection released; 177/∞ connections in use
+[2026-12-04 11:40:28,057] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:28,057] :: INFO - Listener 'default': Connection released; 176/∞ connections in use
+[2026-12-04 11:40:28,614] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:28,614] :: INFO - Listener 'default': Connection released; 175/∞ connections in use
+[2026-12-04 11:40:28,901] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:28,901] :: INFO - Listener 'default': Connection released; 174/∞ connections in use
+[2026-12-04 11:40:28,934] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:28,934] :: INFO - Listener 'default': Connection released; 173/∞ connections in use
+[2026-12-04 11:40:29,893] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:29,893] :: INFO - Listener 'default': Connection released; 172/∞ connections in use
+[2026-12-04 11:40:30,885] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:30,886] :: INFO - Listener 'default': Connection released; 171/∞ connections in use
+[2026-12-04 11:40:31,187] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:31,187] :: INFO - Listener 'default': Connection released; 170/∞ connections in use
+[2026-12-04 11:40:31,805] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:31,805] :: INFO - Listener 'default': Connection released; 169/∞ connections in use
+[2026-12-04 11:40:31,916] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:31,916] :: INFO - Listener 'default': Connection released; 168/∞ connections in use
+[2026-12-04 11:40:32,901] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:32,901] :: INFO - Listener 'default': Connection released; 167/∞ connections in use
+[2026-12-04 11:40:33,330] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:33,330] :: INFO - Listener 'default': Connection released; 166/∞ connections in use
+[2026-12-04 11:40:33,916] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:33,916] :: INFO - Listener 'default': Connection released; 165/∞ connections in use
+[2026-12-04 11:40:34,741] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:34,741] :: INFO - Listener 'default': Connection released; 164/∞ connections in use
+[2026-12-04 11:40:34,784] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:34,784] :: INFO - Listener 'default': Connection released; 163/∞ connections in use
+[2026-12-04 11:40:34,915] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:34,915] :: INFO - Listener 'default': Connection released; 162/∞ connections in use
+[2026-12-04 11:40:35,859] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:35,860] :: INFO - Listener 'default': Connection released; 161/∞ connections in use
+[2026-12-04 11:40:36,050] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:36,050] :: INFO - Listener 'default': Connection released; 160/∞ connections in use
+[2026-12-04 11:40:36,919] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:36,920] :: INFO - Listener 'default': Connection released; 159/∞ connections in use
+[2026-12-04 11:40:37,298] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:37,299] :: INFO - Listener 'default': Connection released; 158/∞ connections in use
+[2026-12-04 11:40:37,932] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:37,932] :: INFO - Listener 'default': Connection released; 157/∞ connections in use
+[2026-12-04 11:40:38,931] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:38,931] :: INFO - Listener 'default': Connection released; 156/∞ connections in use
+[2026-12-04 11:40:38,942] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:38,943] :: INFO - Listener 'default': Connection released; 155/∞ connections in use
+[2026-12-04 11:40:39,523] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:39,523] :: INFO - Listener 'default': Connection released; 154/∞ connections in use
+[2026-12-04 11:40:39,951] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:39,951] :: INFO - Listener 'default': Connection released; 153/∞ connections in use
+[2026-12-04 11:40:40,943] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:40,943] :: INFO - Listener 'default': Connection released; 152/∞ connections in use
+[2026-12-04 11:40:41,841] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:41,841] :: INFO - Listener 'default': Connection released; 151/∞ connections in use
+[2026-12-04 11:40:41,939] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:41,939] :: INFO - Listener 'default': Connection released; 150/∞ connections in use
+[2026-12-04 11:40:41,940] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:41,940] :: INFO - Listener 'default': Connection released; 149/∞ connections in use
+[2026-12-04 11:40:42,129] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:42,129] :: INFO - Listener 'default': Connection released; 148/∞ connections in use
+[2026-12-04 11:40:42,948] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:42,948] :: INFO - Listener 'default': Connection released; 147/∞ connections in use
+[2026-12-04 11:40:43,626] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:43,626] :: INFO - Listener 'default': Connection released; 146/∞ connections in use
+[2026-12-04 11:40:43,949] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:43,950] :: INFO - Listener 'default': Connection released; 145/∞ connections in use
+[2026-12-04 11:40:44,950] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:44,950] :: INFO - Listener 'default': Connection released; 144/∞ connections in use
+[2026-12-04 11:40:45,013] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:45,013] :: INFO - Listener 'default': Connection released; 143/∞ connections in use
+[2026-12-04 11:40:45,635] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:45,635] :: INFO - Listener 'default': Connection released; 142/∞ connections in use
+[2026-12-04 11:40:45,957] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:45,957] :: INFO - Listener 'default': Connection released; 141/∞ connections in use
+[2026-12-04 11:40:46,952] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:46,953] :: INFO - Listener 'default': Connection released; 140/∞ connections in use
+[2026-12-04 11:40:46,956] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:46,956] :: INFO - Listener 'default': Connection released; 139/∞ connections in use
+[2026-12-04 11:40:46,967] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:46,967] :: INFO - Listener 'default': Connection released; 138/∞ connections in use
+[2026-12-04 11:40:47,133] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:47,133] :: INFO - Listener 'default': Connection released; 137/∞ connections in use
+[2026-12-04 11:40:47,148] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:47,149] :: INFO - Listener 'default': Connection released; 136/∞ connections in use
+[2026-12-04 11:40:47,961] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:47,961] :: INFO - Listener 'default': Connection released; 135/∞ connections in use
+[2026-12-04 11:40:48,667] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:48,667] :: INFO - Listener 'default': Connection released; 134/∞ connections in use
+[2026-12-04 11:40:48,673] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:48,673] :: INFO - Listener 'default': Connection released; 133/∞ connections in use
+[2026-12-04 11:40:48,986] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:48,986] :: INFO - Listener 'default': Connection released; 132/∞ connections in use
+[2026-12-04 11:40:49,970] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:49,970] :: INFO - Listener 'default': Connection released; 131/∞ connections in use
+[2026-12-04 11:40:50,160] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:50,160] :: INFO - Listener 'default': Connection released; 130/∞ connections in use
+[2026-12-04 11:40:50,971] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:50,971] :: INFO - Listener 'default': Connection released; 129/∞ connections in use
+[2026-12-04 11:40:51,833] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:51,833] :: INFO - Listener 'default': Connection released; 128/∞ connections in use
+[2026-12-04 11:40:52,825] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:52,826] :: INFO - Listener 'default': Connection released; 127/∞ connections in use
+[2026-12-04 11:40:52,984] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:52,984] :: INFO - Listener 'default': Connection released; 126/∞ connections in use
+[2026-12-04 11:40:52,986] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:52,986] :: INFO - Listener 'default': Connection released; 125/∞ connections in use
+[2026-12-04 11:40:53,343] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:53,343] :: INFO - Listener 'default': Connection released; 124/∞ connections in use
+[2026-12-04 11:40:53,986] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:53,986] :: INFO - Listener 'default': Connection released; 123/∞ connections in use
+[2026-12-04 11:40:54,353] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:54,353] :: INFO - Listener 'default': Connection released; 122/∞ connections in use
+[2026-12-04 11:40:54,903] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:54,903] :: INFO - Listener 'default': Connection released; 121/∞ connections in use
+[2026-12-04 11:40:55,001] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:55,001] :: INFO - Listener 'default': Connection released; 120/∞ connections in use
+[2026-12-04 11:40:55,914] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:55,914] :: INFO - Listener 'default': Connection released; 119/∞ connections in use
+[2026-12-04 11:40:56,015] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:56,016] :: INFO - Listener 'default': Connection released; 118/∞ connections in use
+[2026-12-04 11:40:57,012] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:57,012] :: INFO - Listener 'default': Connection released; 117/∞ connections in use
+[2026-12-04 11:40:57,934] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:57,934] :: INFO - Listener 'default': Connection released; 116/∞ connections in use
+[2026-12-04 11:40:57,938] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:57,938] :: INFO - Listener 'default': Connection released; 115/∞ connections in use
+[2026-12-04 11:40:58,012] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:58,012] :: INFO - Listener 'default': Connection released; 114/∞ connections in use
+[2026-12-04 11:40:58,946] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:58,946] :: INFO - Listener 'default': Connection released; 113/∞ connections in use
+[2026-12-04 11:40:59,015] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:59,015] :: INFO - Listener 'default': Connection released; 112/∞ connections in use
+[2026-12-04 11:40:59,045] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:59,045] :: INFO - Listener 'default': Connection released; 111/∞ connections in use
+[2026-12-04 11:40:59,049] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:59,049] :: INFO - Listener 'default': Connection released; 110/∞ connections in use
+[2026-12-04 11:40:59,454] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:40:59,454] :: INFO - Listener 'default': Connection released; 109/∞ connections in use
+[2026-12-04 11:41:00,044] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:00,044] :: INFO - Listener 'default': Connection released; 108/∞ connections in use
+[2026-12-04 11:41:00,976] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:00,976] :: INFO - Listener 'default': Connection released; 107/∞ connections in use
+[2026-12-04 11:41:01,014] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:01,014] :: INFO - Listener 'default': Connection released; 106/∞ connections in use
+[2026-12-04 11:41:01,029] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:01,029] :: INFO - Listener 'default': Connection released; 105/∞ connections in use
+[2026-12-04 11:41:02,028] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:02,029] :: INFO - Listener 'default': Connection released; 104/∞ connections in use
+[2026-12-04 11:41:02,045] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:02,045] :: INFO - Listener 'default': Connection released; 103/∞ connections in use
+[2026-12-04 11:41:02,048] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:02,048] :: INFO - Listener 'default': Connection released; 102/∞ connections in use
+[2026-12-04 11:41:02,055] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:02,055] :: INFO - Listener 'default': Connection released; 101/∞ connections in use
+[2026-12-04 11:41:02,544] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:02,544] :: INFO - Listener 'default': Connection released; 100/∞ connections in use
+[2026-12-04 11:41:03,051] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:03,051] :: INFO - Listener 'default': Connection released; 99/∞ connections in use
+[2026-12-04 11:41:03,640] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:03,640] :: INFO - Listener 'default': Connection released; 98/∞ connections in use
+[2026-12-04 11:41:04,051] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:04,051] :: INFO - Listener 'default': Connection released; 97/∞ connections in use
+[2026-12-04 11:41:04,064] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:04,064] :: INFO - Listener 'default': Connection released; 96/∞ connections in use
+[2026-12-04 11:41:04,115] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:04,115] :: INFO - Listener 'default': Connection released; 95/∞ connections in use
+[2026-12-04 11:41:04,190] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:04,191] :: INFO - Listener 'default': Connection released; 94/∞ connections in use
+[2026-12-04 11:41:05,111] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:05,112] :: INFO - Listener 'default': Connection released; 93/∞ connections in use
+[2026-12-04 11:41:05,592] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:05,592] :: INFO - Listener 'default': Connection released; 92/∞ connections in use
+[2026-12-04 11:41:05,682] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:05,682] :: INFO - Listener 'default': Connection released; 91/∞ connections in use
+[2026-12-04 11:41:06,078] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:06,078] :: INFO - Listener 'default': Connection released; 90/∞ connections in use
+[2026-12-04 11:41:06,644] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:06,644] :: INFO - Listener 'default': Connection released; 89/∞ connections in use
+[2026-12-04 11:41:07,058] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:07,058] :: INFO - Listener 'default': Connection released; 88/∞ connections in use
+[2026-12-04 11:41:07,059] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:07,059] :: INFO - Listener 'default': Connection released; 87/∞ connections in use
+[2026-12-04 11:41:07,079] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:07,079] :: INFO - Listener 'default': Connection released; 86/∞ connections in use
+[2026-12-04 11:41:07,087] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:07,087] :: INFO - Listener 'default': Connection released; 85/∞ connections in use
+[2026-12-04 11:41:08,086] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:08,087] :: INFO - Listener 'default': Connection released; 84/∞ connections in use
+[2026-12-04 11:41:08,752] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:08,752] :: INFO - Listener 'default': Connection released; 83/∞ connections in use
+[2026-12-04 11:41:08,785] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:08,786] :: INFO - Listener 'default': Connection released; 82/∞ connections in use
+[2026-12-04 11:41:09,078] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:09,078] :: INFO - Listener 'default': Connection released; 81/∞ connections in use
+[2026-12-04 11:41:09,784] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:09,784] :: INFO - Listener 'default': Connection released; 80/∞ connections in use
+[2026-12-04 11:41:10,091] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:10,091] :: INFO - Listener 'default': Connection released; 79/∞ connections in use
+[2026-12-04 11:41:11,093] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:11,093] :: INFO - Listener 'default': Connection released; 78/∞ connections in use
+[2026-12-04 11:41:11,300] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:11,300] :: INFO - Listener 'default': Connection released; 77/∞ connections in use
+[2026-12-04 11:41:11,854] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:11,855] :: INFO - Listener 'default': Connection released; 76/∞ connections in use
+[2026-12-04 11:41:12,097] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:12,097] :: INFO - Listener 'default': Connection released; 75/∞ connections in use
+[2026-12-04 11:41:13,096] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:13,096] :: INFO - Listener 'default': Connection released; 74/∞ connections in use
+[2026-12-04 11:41:13,109] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:13,109] :: INFO - Listener 'default': Connection released; 73/∞ connections in use
+[2026-12-04 11:41:13,116] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:13,116] :: INFO - Listener 'default': Connection released; 72/∞ connections in use
+[2026-12-04 11:41:13,270] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:13,270] :: INFO - Listener 'default': Connection released; 71/∞ connections in use
+[2026-12-04 11:41:13,375] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:13,376] :: INFO - Listener 'default': Connection released; 70/∞ connections in use
+[2026-12-04 11:41:14,117] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:14,118] :: INFO - Listener 'default': Connection released; 69/∞ connections in use
+[2026-12-04 11:41:14,360] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:14,361] :: INFO - Listener 'default': Connection released; 68/∞ connections in use
+[2026-12-04 11:41:14,887] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:14,888] :: INFO - Listener 'default': Connection released; 67/∞ connections in use
+[2026-12-04 11:41:15,125] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:15,125] :: INFO - Listener 'default': Connection released; 66/∞ connections in use
+[2026-12-04 11:41:16,121] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:16,121] :: INFO - Listener 'default': Connection released; 65/∞ connections in use
+[2026-12-04 11:41:16,420] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:16,420] :: INFO - Listener 'default': Connection released; 64/∞ connections in use
+[2026-12-04 11:41:17,117] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:17,117] :: INFO - Listener 'default': Connection released; 63/∞ connections in use
+[2026-12-04 11:41:17,438] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:17,438] :: INFO - Listener 'default': Connection released; 62/∞ connections in use
+[2026-12-04 11:41:17,891] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:17,891] :: INFO - Listener 'default': Connection released; 61/∞ connections in use
+[2026-12-04 11:41:18,137] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:18,137] :: INFO - Listener 'default': Connection released; 60/∞ connections in use
+[2026-12-04 11:41:19,130] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:19,130] :: INFO - Listener 'default': Connection released; 59/∞ connections in use
+[2026-12-04 11:41:19,133] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:19,134] :: INFO - Listener 'default': Connection released; 58/∞ connections in use
+[2026-12-04 11:41:19,158] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:19,158] :: INFO - Listener 'default': Connection released; 57/∞ connections in use
+[2026-12-04 11:41:19,451] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:19,451] :: INFO - Listener 'default': Connection released; 56/∞ connections in use
+[2026-12-04 11:41:19,456] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:19,456] :: INFO - Listener 'default': Connection released; 55/∞ connections in use
+[2026-12-04 11:41:20,157] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:20,157] :: INFO - Listener 'default': Connection released; 54/∞ connections in use
+[2026-12-04 11:41:20,525] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:20,525] :: INFO - Listener 'default': Connection released; 53/∞ connections in use
+[2026-12-04 11:41:20,525] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:20,525] :: INFO - Listener 'default': Connection released; 52/∞ connections in use
+[2026-12-04 11:41:21,526] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:21,526] :: INFO - Listener 'default': Connection released; 51/∞ connections in use
+[2026-12-04 11:41:21,537] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:21,538] :: INFO - Listener 'default': Connection released; 50/∞ connections in use
+[2026-12-04 11:41:22,532] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:22,532] :: INFO - Listener 'default': Connection released; 49/∞ connections in use
+[2026-12-04 11:41:23,533] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:23,533] :: INFO - Listener 'default': Connection released; 48/∞ connections in use
+[2026-12-04 11:41:24,527] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:24,527] :: INFO - Listener 'default': Connection released; 47/∞ connections in use
+[2026-12-04 11:41:24,541] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:24,541] :: INFO - Listener 'default': Connection released; 46/∞ connections in use
+[2026-12-04 11:41:25,526] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:25,526] :: INFO - Listener 'default': Connection released; 45/∞ connections in use
+[2026-12-04 11:41:25,528] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:25,528] :: INFO - Listener 'default': Connection released; 44/∞ connections in use
+[2026-12-04 11:41:25,544] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:25,544] :: INFO - Listener 'default': Connection released; 43/∞ connections in use
+[2026-12-04 11:41:26,527] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:26,528] :: INFO - Listener 'default': Connection released; 42/∞ connections in use
+[2026-12-04 11:41:26,531] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:26,531] :: INFO - Listener 'default': Connection released; 41/∞ connections in use
+[2026-12-04 11:41:26,552] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:26,552] :: INFO - Listener 'default': Connection released; 40/∞ connections in use
+[2026-12-04 11:41:27,537] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:27,537] :: INFO - Listener 'default': Connection released; 39/∞ connections in use
+[2026-12-04 11:41:28,530] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:28,530] :: INFO - Listener 'default': Connection released; 38/∞ connections in use
+[2026-12-04 11:41:28,548] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:28,548] :: INFO - Listener 'default': Connection released; 37/∞ connections in use
+[2026-12-04 11:41:29,547] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:29,547] :: INFO - Listener 'default': Connection released; 36/∞ connections in use
+[2026-12-04 11:41:29,554] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:29,554] :: INFO - Listener 'default': Connection released; 35/∞ connections in use
+[2026-12-04 11:41:29,565] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:29,565] :: INFO - Listener 'default': Connection released; 34/∞ connections in use
+[2026-12-04 11:41:30,551] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:30,551] :: INFO - Listener 'default': Connection released; 33/∞ connections in use
+[2026-12-04 11:41:30,559] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:30,559] :: INFO - Listener 'default': Connection released; 32/∞ connections in use
+[2026-12-04 11:41:31,549] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:31,549] :: INFO - Listener 'default': Connection released; 31/∞ connections in use
+[2026-12-04 11:41:31,552] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:31,552] :: INFO - Listener 'default': Connection released; 30/∞ connections in use
+[2026-12-04 11:41:32,552] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:32,552] :: INFO - Listener 'default': Connection released; 29/∞ connections in use
+[2026-12-04 11:41:33,550] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:33,550] :: INFO - Listener 'default': Connection released; 28/∞ connections in use
+[2026-12-04 11:41:33,562] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:33,562] :: INFO - Listener 'default': Connection released; 27/∞ connections in use
+[2026-12-04 11:41:34,547] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:34,547] :: INFO - Listener 'default': Connection released; 26/∞ connections in use
+[2026-12-04 11:41:34,555] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:34,555] :: INFO - Listener 'default': Connection released; 25/∞ connections in use
+[2026-12-04 11:41:34,558] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:34,558] :: INFO - Listener 'default': Connection released; 24/∞ connections in use
+[2026-12-04 11:41:34,563] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:34,563] :: INFO - Listener 'default': Connection released; 23/∞ connections in use
+[2026-12-04 11:41:35,559] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:35,559] :: INFO - Listener 'default': Connection released; 22/∞ connections in use
+[2026-12-04 11:41:36,560] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:36,561] :: INFO - Listener 'default': Connection released; 21/∞ connections in use
+[2026-12-04 11:41:36,561] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:36,561] :: INFO - Listener 'default': Connection released; 20/∞ connections in use
+[2026-12-04 11:41:37,562] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:37,562] :: INFO - Listener 'default': Connection released; 19/∞ connections in use
+[2026-12-04 11:41:37,571] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:37,571] :: INFO - Listener 'default': Connection released; 18/∞ connections in use
+[2026-12-04 11:41:38,562] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:38,562] :: INFO - Listener 'default': Connection released; 17/∞ connections in use
+[2026-12-04 11:41:39,563] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:39,563] :: INFO - Listener 'default': Connection released; 16/∞ connections in use
+[2026-12-04 11:41:40,560] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:40,560] :: INFO - Listener 'default': Connection released; 15/∞ connections in use
+[2026-12-04 11:41:40,573] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:40,573] :: INFO - Listener 'default': Connection released; 14/∞ connections in use
+[2026-12-04 11:41:40,576] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:40,576] :: INFO - Listener 'default': Connection released; 13/∞ connections in use
+[2026-12-04 11:41:41,577] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:41,577] :: INFO - Listener 'default': Connection released; 12/∞ connections in use
+[2026-12-04 11:41:42,568] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:42,569] :: INFO - Listener 'default': Connection released; 11/∞ connections in use
+[2026-12-04 11:41:42,576] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:42,576] :: INFO - Listener 'default': Connection released; 10/∞ connections in use
+[2026-12-04 11:41:43,579] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:43,579] :: INFO - Listener 'default': Connection released; 9/∞ connections in use
+[2026-12-04 11:41:44,567] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:44,568] :: INFO - Listener 'default': Connection released; 8/∞ connections in use
+[2026-12-04 11:41:44,569] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:44,569] :: INFO - Listener 'default': Connection released; 7/∞ connections in use
+[2026-12-04 11:41:45,569] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:45,570] :: INFO - Listener 'default': Connection released; 6/∞ connections in use
+[2026-12-04 11:41:45,570] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:45,570] :: INFO - Listener 'default': Connection released; 5/∞ connections in use
+[2026-12-04 11:41:46,570] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:46,570] :: INFO - Listener 'default': Connection released; 4/∞ connections in use
+[2026-12-04 11:41:47,442] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:41:47,443] :: INFO - Listener 'default': Connection released; 3/∞ connections in use
+[2026-12-04 11:42:02,448] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:42:02,448] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:42:02,448] :: INFO - Listener 'default': Connection released; 2/∞ connections in use
+[2026-12-04 11:42:02,448] :: INFO - Listener 'default': Connection released; 1/∞ connections in use
+[2026-12-04 11:42:03,504] :: INFO - ### 'on_broker_client_disconnected' EVENT FIRED ###
+[2026-12-04 11:42:03,505] :: INFO - Listener 'default': Connection released; 0/∞ connections in use
